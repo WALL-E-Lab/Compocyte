@@ -9,6 +9,7 @@ Compocyte
    :hidden:
    :caption: Tutorials
 
+   INSTALL
    tutorials/getting_started
    tutorials/01_training_PBMC_classifier
    tutorials/02_modifying_classifiers
@@ -45,6 +46,12 @@ Quick links
 
 .. grid:: 1 2 2 2
    :gutter: 2
+
+   .. grid-item-card:: Installation
+      :link: INSTALL
+      :link-type: doc
+
+      Choose a minimal, pretrained-only, training, or full installation.
 
    .. grid-item-card:: Getting started
       :link: tutorials/getting_started

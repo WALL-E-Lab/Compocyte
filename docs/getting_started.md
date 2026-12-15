@@ -23,18 +23,25 @@ Your files will then be accessible inside the container at /data.
 
 ### Manual installation
 
-Alternatively, you can install Python 3.14 using micromamba or another environment manager, and then install Compocyte and its dependencies from source/PyPI.
+Alternatively, create a Python >= 3.12 environment using micromamba/conda and install only the Compocyte profile you need (see the **Installing Compocyte** guide in `docs/INSTALL.md` for all modular extras):
 
 ```bash
-micromamba create -n compocyte_python314 python=3.14
-micromamba activate compocyte_python314
-micromamba install gcc gxx graphviz pygraphviz
-pip install Compocyte
+micromamba create -n compocyte python=3.12
+micromamba activate compocyte
+
+# Pick the profile that fits your task:
+pip install Compocyte                  # Minimal: sklearn (LogisticRegression / DummyClassifier)
+pip install "Compocyte[pretrained]"    # Pretrained PBMC / TIL classifiers (DenseTorch)
+pip install "Compocyte[train]"         # Train DenseTorch classifiers from scratch
+
+# Or install the complete package (requires system graphviz for pygraphviz):
+micromamba install -c conda-forge gcc gxx graphviz pygraphviz
+pip install "Compocyte[all]"
 ```
 
 ## Pretrained model files
 
-Pretrained Compocyte models are available on Zenodo.
+Pretrained Compocyte models are available on Zenodo (requires `Compocyte[pretrained]` or `Compocyte[all]`):
 - [PBMC classifier 1.0](https://zenodo.org/records/19708295)
 - [TIL classifier 1.0](https://zenodo.org/records/19707910)
 
@@ -58,7 +65,7 @@ hc = til_pretrained()
 adata = Compocyte.data.sample_data()
 hc.load_adata(adata)
 
-hc.predict_all_child_nodes('blood')
+hc.predict_all_child_nodes('blood')  # auto-uses CUDA/MPS/CPU, or pass device='cuda' / 'cpu'
 print(hc.adata.obs)
 ```
 Because the prediction process is hierarchical in nature we need to specify the root node for our inference run.  Don't be confused by our choice of root node above. 

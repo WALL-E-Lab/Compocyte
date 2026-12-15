@@ -134,3 +134,10 @@ dmypy.json
 **/generated/
 **/exclude
 **/cellxgene_tools.py
+
+# hatch-vcs: dynamically generated version file; do not track.
+src/Compocyte/_version.py
+
+# Editor / OS
+.DS_Store
+*.swp
