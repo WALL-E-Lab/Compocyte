@@ -168,3 +168,22 @@ comparison/foundation_model/models/cl/cl.obo
 # Editor / OS (merged from comparison/foundation_model/.gitignore)
 .DS_Store
 *.swp
+
+comparison/foundation_model/.venv_scimilarity/
+comparison/foundation_model/embeddings/
+
+# [pretrainedmodel_bench] large / regenerable artifacts — keep code, docs, mappings, small results
+comparison/foundation_model/*.log
+comparison/foundation_model/models/cl.obo
+comparison/foundation_model/models/azimuth/*.log
+comparison/foundation_model/models/celltypist/*.pkl
+comparison/foundation_model/models/**/*.ckpt
+comparison/foundation_model/models/**/*.bin
+comparison/foundation_model/models/**/*.tdb
+comparison/foundation_model/models/**/*.wrt
+comparison/foundation_model/models/**/*.tar.gz
+comparison/foundation_model/models/scimilarity/model_v1.1/cellsearch/
+comparison/foundation_model/models/scimilarity/model_v1.1/annotation/labelled_kNN.bin
+comparison/foundation_model/models/scimilarity/model_v1.1/annotation/reference_labels.tsv
+comparison/foundation_model/predictions_raw/**/*.tsv
+comparison/foundation_model/predictions_raw/**/*_parts/
