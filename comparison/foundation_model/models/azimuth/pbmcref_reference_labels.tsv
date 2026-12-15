@@ -1,0 +1,96 @@
+level	label
+celltype.l1	B
+celltype.l1	CD4 T
+celltype.l1	CD8 T
+celltype.l1	DC
+celltype.l1	Mono
+celltype.l1	NK
+celltype.l1	other
+celltype.l1	other T
+celltype.l2	ASDC
+celltype.l2	B intermediate
+celltype.l2	B memory
+celltype.l2	B naive
+celltype.l2	CD14 Mono
+celltype.l2	CD16 Mono
+celltype.l2	CD4 CTL
+celltype.l2	CD4 Naive
+celltype.l2	CD4 Proliferating
+celltype.l2	CD4 TCM
+celltype.l2	CD4 TEM
+celltype.l2	CD8 Naive
+celltype.l2	CD8 Proliferating
+celltype.l2	CD8 TCM
+celltype.l2	CD8 TEM
+celltype.l2	cDC1
+celltype.l2	cDC2
+celltype.l2	dnT
+celltype.l2	Eryth
+celltype.l2	gdT
+celltype.l2	HSPC
+celltype.l2	ILC
+celltype.l2	MAIT
+celltype.l2	NK
+celltype.l2	NK Proliferating
+celltype.l2	NK_CD56bright
+celltype.l2	pDC
+celltype.l2	Plasmablast
+celltype.l2	Platelet
+celltype.l2	Treg
+celltype.l3	ASDC_mDC
+celltype.l3	ASDC_pDC
+celltype.l3	B intermediate kappa
+celltype.l3	B intermediate lambda
+celltype.l3	B memory kappa
+celltype.l3	B memory lambda
+celltype.l3	B naive kappa
+celltype.l3	B naive lambda
+celltype.l3	CD14 Mono
+celltype.l3	CD16 Mono
+celltype.l3	CD4 CTL
+celltype.l3	CD4 Naive
+celltype.l3	CD4 Proliferating
+celltype.l3	CD4 TCM_1
+celltype.l3	CD4 TCM_2
+celltype.l3	CD4 TCM_3
+celltype.l3	CD4 TEM_1
+celltype.l3	CD4 TEM_2
+celltype.l3	CD4 TEM_3
+celltype.l3	CD4 TEM_4
+celltype.l3	CD8 Naive
+celltype.l3	CD8 Naive_2
+celltype.l3	CD8 Proliferating
+celltype.l3	CD8 TCM_1
+celltype.l3	CD8 TCM_2
+celltype.l3	CD8 TCM_3
+celltype.l3	CD8 TEM_1
+celltype.l3	CD8 TEM_2
+celltype.l3	CD8 TEM_3
+celltype.l3	CD8 TEM_4
+celltype.l3	CD8 TEM_5
+celltype.l3	CD8 TEM_6
+celltype.l3	cDC1
+celltype.l3	cDC2_1
+celltype.l3	cDC2_2
+celltype.l3	dnT_1
+celltype.l3	dnT_2
+celltype.l3	Eryth
+celltype.l3	gdT_1
+celltype.l3	gdT_2
+celltype.l3	gdT_3
+celltype.l3	gdT_4
+celltype.l3	HSPC
+celltype.l3	ILC
+celltype.l3	MAIT
+celltype.l3	NK Proliferating
+celltype.l3	NK_1
+celltype.l3	NK_2
+celltype.l3	NK_3
+celltype.l3	NK_4
+celltype.l3	NK_CD56bright
+celltype.l3	pDC
+celltype.l3	Plasma
+celltype.l3	Plasmablast
+celltype.l3	Platelet
+celltype.l3	Treg Memory
+celltype.l3	Treg Naive

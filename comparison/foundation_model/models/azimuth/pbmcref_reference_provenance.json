@@ -1,0 +1,10 @@
+{
+  "reference": "pbmcref",
+  "azimuth_version": "0.5.1",
+  "seurat_version": "5.3.0",
+  "seuratobject_version": "5.2.0",
+  "R_version": "R version 4.5.1 (2025-06-13)",
+  "reference_cells": 36433,
+  "reference_genes": 5000,
+  "reference_version": "1.0.0"
+}

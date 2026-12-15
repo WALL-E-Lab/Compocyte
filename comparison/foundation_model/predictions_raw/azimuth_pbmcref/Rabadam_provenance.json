@@ -1,0 +1,14 @@
+{
+  "dataset": "Rabadam",
+  "n_cells": 105827,
+  "n_genes": 25454,
+  "runtime_s": 246.6,
+  "threads": 8,
+  "azimuth_version": "0.5.1",
+  "seurat_version": "5.3.0",
+  "seuratobject_version": "5.2.0",
+  "R_version": "R version 4.5.1 (2025-06-13)",
+  "reference": "pbmcref",
+  "reference_version": null,
+  "annotation_levels": []
+}
