@@ -58,9 +58,14 @@ class HierarchyBase():
     def plot_hierarchy(self):
         """Plot hierarchical cell labels.
         """
-
+        try:
+            pos = nx.drawing.nx_agraph.graphviz_layout(self.graph, prog='twopi')
+        except ImportError as e:
+            raise ImportError(
+                "plot_hierarchy requires the 'atlas' extra (pygraphviz + system graphviz): "
+                'pip install "Compocyte[atlas]"'
+            ) from e
         fig, ax = plt.subplots(figsize=(10, 10))
-        pos = nx.drawing.nx_agraph.graphviz_layout(self.graph, prog='twopi')
         nx.draw(self.graph, pos, with_labels=True, arrows=True, ax=ax)
 
     def get_children_obs_key(self, parent_node):
