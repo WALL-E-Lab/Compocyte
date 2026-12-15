@@ -1,0 +1,27 @@
+{
+  "mapping_version": "cytopus-v2-cl-v2-qc-fix",
+  "no_model_inference": true,
+  "table_s5": "mappings/sources/compocyte_biorxiv_v2_suppl_media-7.csv",
+  "table_s5_sha256": "4587174a83d51795b6b15acafeeedd5f360e4693f59bae4b50e47d97244302f9",
+  "bridge": "mappings/cl_cytopus_bridge.csv",
+  "bridge_sha256": "7b219f36226a01ae5522c51934949fadec5cc1449b6759a388a6ff36d5507320",
+  "cytopus_hierarchy_source": "comparison/data/suco_pbmc/hierarchy.pkl",
+  "cytopus_hierarchy_sha256": "97041c219ff88408f256f973e256bc301502121962c1cb0da2a1c0ea68d7c182",
+  "cytopus_nodes": 86,
+  "cytopus_edges": 85,
+  "cytopus_root": "Blood",
+  "cl_obo_sha256": "f6c5911182da822693ac55e5cc3ca240301ac93e9a0b2494e87909705c852941",
+  "paperclip": {
+    "compocyte": "bio_42381a727236",
+    "cytopus_spectra": "PMC10958532",
+    "scimilarity": "PMC11864978"
+  },
+  "ground_truth_rows": 106,
+  "bridge_conflict_rows": 17,
+  "method_rows": {
+    "azimuth_pbmcref": 49,
+    "celltypist_immune": 99,
+    "panhuman_azimuth": 448,
+    "scimilarity_native": 203
+  }
+}

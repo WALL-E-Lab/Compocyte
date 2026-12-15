@@ -1,0 +1,18 @@
+cl_id	gt_tableS5	celltypist_tableS5	azimuth_tableS5	distinct_tableS5_targets	cl_routed_prediction_target	prediction_mapping_source	decision_note
+CL:0000049	Blood	CMP->MCP		Blood;MCP	MCP	curated_cl_override	Common myeloid progenitor corresponds to Cytopus MCP
+CL:0000057	Remove	Fibroblasts->Blood		Blood;Remove	Blood	explicit_root_fallback	Valid CL prediction outside the PBMC Cytopus subtree; retained at Blood root; Table S5 Remove applies to GT, not prediction filtering (CL:0000057)
+CL:0000097	Remove	Mast cells->Blood		Blood;Remove	Blood	curated_cl_override	Mast-cell prediction retained at root, not silently dropped
+CL:0000113		MNP->Blood;Mono-mac->M		Blood;M	M	curated_cl_override	Mononuclear phagocyte union maps to the broad myeloid parent
+CL:0000115	Remove	Endothelial cells->Blood		Blood;Remove	Blood	explicit_root_fallback	Valid CL prediction outside the PBMC Cytopus subtree; retained at Blood root; Table S5 Remove applies to GT, not prediction filtering (CL:0000115)
+CL:0000235	Remove	Erythrophagocytic macrophages->M;Intermediate macrophages->M;Intestinal macrophages->M;Kidney-resident macrophages->M;Macrophages->M		M;Remove	M	curated_cl_override	Macrophage prediction scored at broad Cytopus myeloid parent
+CL:0000451	DC	DC precursor->DC;DC->DC;DC3->cDC3;Transitional DC->DC		DC;cDC3	DC	tableS5_cl_exact	Exact CL-ID match in PBMC_extended_to_Cytopus
+CL:0000553		Early MK->PL;Megakaryocyte precursor->Blood		Blood;PL	Blood	curated_cl_override	Megakaryocyte progenitor remains at root, consistent with Table S5
+CL:0000583	Remove	Alveolar macrophages->M		M;Remove	M	curated_cl_override	Alveolar macrophage prediction scored at broad myeloid parent
+CL:0000623	NK	NK cells->NK;Transitional NK->NK	NK->CD56dim-NK;NK_1->CD56dim-NK;NK_2->CD56dim-NK;NK_3->CD56dim-NK;NK_4->CD56dim-NK	CD56dim-NK;NK	NK	tableS5_cl_exact	Exact CL-ID match in PBMC_extended_to_Cytopus
+CL:0000624	CD4-T	Tcm/Naive helper T cells->CD4-TCM		CD4-T;CD4-TCM	CD4-T	tableS5_cl_exact	Exact CL-ID match in PBMC_extended_to_Cytopus
+CL:0000625	CD8-T	CD8a/a->CD8-T;CD8a/b(entry)->CD8-T;Tcm/Naive cytotoxic T cells->CD8-TCM		CD8-T;CD8-TCM	CD8-T	tableS5_cl_exact	Exact CL-ID match in PBMC_extended_to_Cytopus
+CL:0000784	p-DC	pDC precursor->Blood;pDC->p-DC	pDC->p-DC	Blood;p-DC	p-DC	tableS5_cl_exact	Exact CL-ID match in PBMC_extended_to_Cytopus
+CL:0000786	PB	Plasma cells->PB	Plasma->plasma-blast	PB;plasma-blast	PB	tableS5_cl_exact	Exact CL-ID match in PBMC_extended_to_Cytopus
+CL:0000936		ELP->Blood;Early lymphoid/T lymphoid->TNK		Blood;TNK	Blood	cl_is_a_ancestor	Nearest mapped CL ancestor(s) at distance 1: CL:0011026; candidate Cytopus target(s): Blood
+CL:0001044	CD4-T	Tem/Effector helper T cells PD1+->CD8-T;Tem/Effector helper T cells->CD4-TEM		CD4-T;CD4-TEM;CD8-T	CD4-T	tableS5_cl_exact	Exact CL-ID match in PBMC_extended_to_Cytopus
+CL:0002399	cDC	DC2->cDC2	cDC2->cDC2;cDC2_1->cDC2;cDC2_2->cDC2	cDC;cDC2	cDC2	curated_cl_override	CD1c+ conventional DC; native Azimuth/CellTypist maps support cDC2
