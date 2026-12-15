@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-12-10T09:25:34.460622+00:00",
+  "mapping_version": "cytopus-v2-cl-v2-qc-fix",
+  "no_model_inference": true,
+  "datasets": [
+    "Lee",
+    "Li",
+    "Heimlich",
+    "Rodriguez_Ubreva",
+    "Rabadam",
+    "Binvignat",
+    "Ivanova",
+    "van_der_Wijst",
+    "Ahern",
+    "Kock",
+    "Yazar"
+  ],
+  "n_metric_rows": 44,
+  "methods": [
+    "panhuman_azimuth",
+    "azimuth_pbmcref",
+    "celltypist_immune",
+    "scimilarity_native"
+  ],
+  "qc_fix": {
+    "method": "celltypist_immune",
+    "datasets": [
+      "Binvignat",
+      "Rabadam"
+    ],
+    "source": "predictions_qc_fix/celltypist_immune/*_low_qcfix"
+  },
+  "ground_truth_policy": "Table S5 Remove and ERY/PL excluded; CL-v2 MAIT alias rescued",
+  "prediction_remove_policy": "never drop predictions based on Table S5 Remove",
+  "out_of_domain_policy": "retain at Blood root and report n_out_of_domain_root",
+  "hierarchical_metric": "Compocyte Hierarchical_Metric-compatible pair-count implementation",
+  "outputs": [
+    "metrics_per_dataset.tsv",
+    "metrics_aggregate.tsv",
+    "mapping_coverage_per_dataset.tsv",
+    "mapping_coverage_summary.tsv",
+    "prediction_label_usage.tsv",
+    "wilcoxon_vs_best.tsv",
+    "per_class_metrics/",
+    "confusion/"
+  ]
+}
