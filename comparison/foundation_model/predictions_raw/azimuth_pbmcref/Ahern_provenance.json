@@ -1,0 +1,18 @@
+{
+  "dataset": "Ahern",
+  "n_cells": 836148,
+  "n_genes": 36285,
+  "query_genes_full": 36285,
+  "runtime_s": 1778.6,
+  "threads": 8,
+  "chunked": true,
+  "chunk_size": 100000,
+  "sct_backend_used": "multicore",
+  "azimuth_version": "0.5.1",
+  "seurat_version": "5.3.0",
+  "seuratobject_version": "5.2.0",
+  "R_version": "R version 4.5.1 (2025-06-13)",
+  "reference": "pbmcref",
+  "reference_version": null,
+  "annotation_levels": ["celltype.l1", "celltype.l1.score", "celltype.l2", "celltype.l2.score", "celltype.l3", "celltype.l3.score"]
+}

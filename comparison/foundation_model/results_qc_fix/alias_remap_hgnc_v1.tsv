@@ -1,0 +1,1596 @@
+method	old_symbol	new_symbol	evidence	hgnc_locus_type	curator	date
+panhuman	AATK	LMTK1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	AC002454.1	CDK6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	AC016831.7	LINC00513	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	AC020916.1	ZSWIM4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	ADSSL1	ADSS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	AES	TLE5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C11orf88	HOATZ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C12orf45	NOPCHAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C15orf41	CDIN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C15orf48	COXFA4L3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C17orf64	CHCT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C17orf99	IL40	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C19orf70	MICOS13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C1orf194	CFAP276	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C1orf61	MIR9-1HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	C20orf194	DNAAF9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C20orf27	ADISSP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C20orf85	CIMIP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C2orf40	ECRG4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C2orf88	AKAP19	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C3orf14	CEP15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C4orf3	ARLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C4orf48	NICOL1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C5orf49	CFAP90	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C6orf48	SNHG32	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	C9orf116	PIERCE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C9orf16	BBLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	C9orf24	SPMIP6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	CCDC173	CFAP210	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	CCDC37-DT	CFAP100-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	COX3	MT-CO3	alias_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	CTGF	CCN2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	CXorf36	DIPK2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	CYR61	CCN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	DDX58	RIGI	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	DWORF	STRIT1	alias_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	EFCAB1	CLXN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM126A	HYCC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM129A	NIBAN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM129B	NIBAN2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM129C	NIBAN3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM155A	NALF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM166B	CIMIP2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM183A	CFAP144	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM189A2	ENTREP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM210B	MIMS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM213A	PRXL2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM49A	CYRIA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM49B	CYRIB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM57B	TLCD3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM71E1	GARIN5A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	FAM92B	CIBAR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	GRASP	TAMALIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	GTDC1	QTMAN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H1F0	H1-0	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H1FNT	H1-7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H1FX	H1-10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H2AFJ	H2AJ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H2AFV	H2AZ2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H2AFX	H2AX	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H2AFY	MACROH2A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H2AFZ	H2AZ1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H3F3A	H3-3A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	H3F3B	H3-3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	IGJ	JCHAIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	IL1RL1	IL33R	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	IVNS1ABP	KLHL39	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	KIAA1551	RESF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	KRBOX1	KRABD1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	LRMP	IRAG2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	LRRC75A-AS1	SNHG29	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	MARC1	MTARC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	MARCH1	MARCHF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	MARCH2	MARCHF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	MARCH3	MARCHF3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	METTL7A	TMT1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	MKL1	MRTFA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	MPP5	PALS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	MRVI1	IRAG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	MRVI1-AS1	IRAG1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	MYLPF	MYL11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	NAT8L	ASPNAT	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	NCL	NUCLEOLIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	ND3	MT-ND3	alias_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	NDUFA4	COXFA4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	NDUFA4L2	COXFA4L2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	ODF3B	CIMAP1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	ODF3L2	CIMAP1D	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	PIFO	CIMAP3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	PLA2G16	PLAAT3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	PQLC3	SLC66A3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	RARRES3	PLAAT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	S100A7L2	S100A7P3	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+panhuman	SEPT11	SEPTIN11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SEPT4	SEPTIN4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SEPT6	SEPTIN6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SEPT7	SEPTIN7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SEPT8	SEPTIN8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SLC9A3R1	NHERF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SLC9A3R2	NHERF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SMIM25	PELATON	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+panhuman	SMIM37	MTLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SMIM6	ERLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	SPTY2D1OS	MISFA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	TCTEX1D2	DYNLT2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	TEX33	CIMIP4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	TEX37	SPMIP9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	TMEM56	TLCD4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	TSTA3	GFUS	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	UHRF1BP1L	BLTP3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	WARS	WARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	WDR34	DYNC2I2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+panhuman	WISP2	CCN5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	AATK	LMTK1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	AC004943.2	ZFHX3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC007032.1	NAMPT-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC007613.1	TXNDC11-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC016831.7	LINC00513	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC020916.1	ZSWIM4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC023157.3	AMN1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC026369.3	IQSEC3-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC093797.1	SORBS2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC110611.2	EXOC1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AC110995.1	LINC03070	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AF117829.1	PARAIL	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AL133415.1	VIM-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AL137003.1	ATXN1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AL391832.3	LINC03108	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	AL928768.3	IGHA1	alias_symbol	immunoglobulin gene	qc-fix-v1	2026-12-09
+celltypist	AZIN1-AS1	MAILR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	BOLA3-AS1	BOLA3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	BTBD11	ABTB3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C11orf72	NDUFV1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	C12orf45	NOPCHAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C12orf65	MTRFR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C15orf48	COXFA4L3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C16orf74	CLMB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C17orf97	LIAT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C17orf99	IL40	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C19orf48	C19orf48P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	C1orf112	FIRRM	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C20orf27	ADISSP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C2orf88	AKAP19	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C3orf86	C3orf86P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	C4orf48	NICOL1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C5orf56	CARINH	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	C7orf50	CHLSN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	C9orf16	BBLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	CACNA1C-AS2	ITFG2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	CCDC151	ODAD3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	CCDC189	CFAP119	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	CCDC65	DRC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	CENPBD1	CENPBD1P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	CENPJ	CPAP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	CIR1	CIRSR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	CTA-384D8.34	LINC03232	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	CXorf21	TASL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	CXorf40A	EOLA1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	DARS-AS1	DARS1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	EEF1AKNMT	METTL13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	ELMSAN1	MIDEAS	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	ERICH1-AS1	DLGAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FAM102A	EEIG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FAM102B	EEIG2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FAM118A	SIRAL2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FAM126A	HYCC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FAM126B	HYCC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FAM198B-AS1	GASK1B-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	FAM210B	MIMS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FAM83A	SACK1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	FCGR1B	FCGR1BP	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	FUT10	POFUT3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	GARS-DT	GARS1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	GATD3A	GATD3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	GPR89A	GPHRA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	GRASP	TAMALIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	H1F0	H1-0	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	H1FX	H1-10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	H2AFJ	H2AJ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	H2AFX	H2AX	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	H2AFY2	MACROH2A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIF1A-AS3	HIF1A-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	HIST1H1B	H1-5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H1C	H1-2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H1D	H1-3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H1E	H1-4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AC	H2AC6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AD	H2AC7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AE	H2AC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AG	H2AC11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AH	H2AC12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AI	H2AC13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AJ	H2AC14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AK	H2AC15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AL	H2AC16	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2AM	H2AC17	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BB	H2BC3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BC	H2BC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BF	H2BC7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BG	H2BC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BH	H2BC9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BI	H2BC10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BJ	H2BC11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BK	H2BC12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BM	H2BC14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H2BN	H2BC15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H3B	H3C2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H3C	H3C3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H3D	H3C4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H3F	H3C7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H3G	H3C8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H3H	H3C10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H3J	H3C12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H4B	H4C2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H4C	H4C3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H4F	H4C6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST1H4H	H4C8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST2H2AA4	H2AC19	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST2H2AB	H2AC21	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST2H2BF	H2BC18	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST2H4B	H4C15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HIST3H2BB	H2BC26	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HNRNPA1P48	HNRNPA1L3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	HSPB11	IFT25	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	IL1RL1	IL33R	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	IVNS1ABP	KLHL39	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	KIAA0895	MATCAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	KIAA1109	BLTP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	KIAA1522	NHSL3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	LINC00346	PRECSIT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	LINC00672	LASP1NB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	LINC00888	SNHG33	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	LINC01357	SLC16A1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	LINC01358	JUN-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	LINC01857	SAILR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	LINC02206	SMASR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	LINC02851	MAHAC	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	LRMP	IRAG2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	MARC1	MTARC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	MARCH3	MARCHF3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	METTL7B	TMT1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	MFSD14B	SLC71A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	MFSD14C	SLC71A3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	MFSD4B	SLC60A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	MFSD4BP1	SLC60A2P1	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	MIR1-1HG-AS1	CRMA	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	MYLPF	MYL11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	N6AMT1	HEMK2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	NCL	NUCLEOLIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	NDUFA4	COXFA4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	ODF3B	CIMAP1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	PALM2-AKAP2	PALM2AKAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	PHB	PHB1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	PRR34-AS1	MIRLET7BHG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	RNF139-AS1	RNF139-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	RPL9P9	RPL9P8	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	RPSAP58	RPSA2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	SH3D21	MNMIP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	SLC22A18AS	SLC67A1-AS	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	SLC9A3R1	NHERF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	SLC9A3R2	NHERF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	SMIM11A	SMIM11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	SMIM25	PELATON	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	SMIM27	TZMP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	ST5	DENND2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	SUCLG2-AS1	SUCLG2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	TDGF1	CRIPTO	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	TMEM161B-AS1	TMEM161B-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	TTC26	IFT56	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	TWISTNB	POLR1F	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	U62317.4	LINC03232	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	UBR5-AS1	UBR5-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+celltypist	VNN3	VNN3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+celltypist	WARS	WARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+celltypist	WDR11-AS1	WDR11-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AAED1	PRXL2C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	AARS	AARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	AATK	LMTK1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	AC002066.1	CAV2-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC002454.1	CDK6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC004704.1	LINC02945	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC004784.1	PSG11-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC004812.2	RAB35-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC004943.2	ZFHX3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC005165.1	LINC03007	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC005253.1	KXD1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC005363.2	TBL3-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC005392.2	LINC03078	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC005884.1	BCAS3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC006160.1	MED28-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC006369.1	CDC42EP3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC007032.1	NAMPT-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC007365.1	LINC02579	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC007383.2	INO80D-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC007389.3	LINC03050	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC007405.2	GAD1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC007613.1	TXNDC11-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC008079.1	FAM230D	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC008957.1	SLC1A3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC009227.1	GALNT13-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC009237.14	LINC03052	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC009292.1	SKOR1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC009975.1	MIR548BAHG	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC010331.1	BICRA-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC010457.1	EGFLAM-AS5	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC010503.4	DENND1C-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC010789.1	LINC03046	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC010904.2	LINC02973	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC010999.2	LINC03065	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC011443.1	PAK4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC011472.4	DOCK6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC011511.2	LIMASI	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC011511.5	ICAM4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC012213.3	LINC02933	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC012360.1	TGFBRAP1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC012568.1	SMAD3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC015660.1	LINC03080	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC016405.3	ZHX2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC016727.1	USP34-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC016747.2	C2orf74-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC016831.7	LINC00513	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC016876.1	MPDU1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC017074.1	LINC02936	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC020916.1	ZSWIM4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC021321.1	ARFGEF1-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC021683.2	LINC03161	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC022211.2	MIF4GD-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC022816.1	LROMI1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC024896.1	TM7SF3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC025048.4	HEATR6-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC025154.2	AQP5-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC026369.3	IQSEC3-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC026412.3	LINC03067	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC027288.3	SYT1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC036108.3	TTC23-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC040169.1	MBTPS1-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC048382.5	ZSCAN2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC051619.4	SLC28A2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC060780.1	BRCA1-OT1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC067930.4	NAPRT-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC069294.1	CYP3A4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC072061.1	CDK13-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC073534.2	LINC03085	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC073957.3	GET4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC074117.1	GTF3C2-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC078788.1	LINC03109	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC078883.3	ITGA6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC079035.1	MON2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC079061.1	SYBU-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC079360.1	TIALD	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC079466.1	ERVE-5	alias_symbol	endogenous retrovirus	qc-fix-v1	2026-12-09
+scimilarity	AC090114.2	LINC03072	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC090559.1	SLC39A13-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC090625.2	SLC1A2-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC090771.2	LINC03111	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC090912.1	RBBP8-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092159.2	TMEM18-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092171.5	LINC03073	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092198.1	LINC03053	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092490.1	LINC02972	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092535.4	SPON2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092620.3	LINC02631	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092683.1	APPAT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC092834.1	PPARGC1A-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC093001.1	TM4SF18-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC093797.1	SORBS2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC093801.1	HAFML	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC093895.1	DMP1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC096677.1	CSRP1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC099850.3	PRR11-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC103746.1	SCDAL	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC104024.2	LINC03245	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC104041.1	LINC01418	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC104653.1	ACTR3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC104958.2	SNTB1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC110995.1	LINC03070	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC116914.2	ITGAE-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC125603.2	LINC03088	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC125616.1	CABP1-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC131009.1	PUS1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AC145207.5	LINC03149	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ACPP	ACP3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ACTN1-AS1	ACTN1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ADAL	MAPDA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ADGRF2	ADGRF2P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	ADPRHL2	ADPRS	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ADSS	ADSS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ADSSL1	ADSS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	AES	TLE5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	AF117829.1	PARAIL	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AF131216.3	TDH-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AJ009632.2	LINC03247	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL033397.2	GCLC-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL035661.1	LINC02967	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL049775.1	FLRT2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL109615.3	SCIRT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL121832.2	RPS21-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL121895.1	EPB41L1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL133279.1	KCNK10-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL133346.1	CCN2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL133371.2	LINC03058	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL133415.1	VIM-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL133465.1	LINC03083	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL133467.1	SYNE3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL136018.1	GZMH-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL136366.1	NFIB-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL137003.1	ATXN1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL137789.1	CR1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL139041.1	SLC46A2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL139147.1	SGIP1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL139294.1	DNAJC6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL139351.1	LINC03079	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL139385.1	NAXD-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL157392.2	FRMD4A-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL161431.1	LINC00370	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL161785.1	LINC02975	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL353759.1	H2BC6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL354696.2	KBTBD6-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL354989.1	DCAF12-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL357079.1	LINC02918	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL391807.1	ADGRB3-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL391832.3	LINC03108	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL451069.3	LINC03068	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL451085.2	PYGO2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL512330.1	CAMTA1-AS3	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL589986.2	CCDST	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL590004.3	TGILR	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL590666.2	BCAN-AS2	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL606489.1	PPP1R15B-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL645608.1	LINC02593	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AL929472.2	INPP5B-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ALG1L	ALG1L1P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	ALOX12-AS1	MIR497HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ALS2CR12	FLACC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ANKRD20A2	ANKRD20A2P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	ANKRD20A3	ANKRD20A3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	ANKRD20A4	ANKRD20A4P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	AP000439.2	LINC02747	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP000439.3	LINC02747	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP000695.1	LNCTSI	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP000842.3	LINC03136	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP000851.1	MMP20-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP001007.1	PKNOX2-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP001626.1	LINC01671	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP002989.1	PDGFDDN	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP003352.1	RPL30-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP003392.1	CENATAC-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP003469.2	LINC03044	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP003555.1	LINC02753	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	AP005671.1	LINC02974	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	APOPT1	COA8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ARMC4	ODAD2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ARMT1	DCPH1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ARNTL	BMAL1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ARNTL2	BMAL2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ARNTL2-AS1	BMAL2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ARSE	ARSL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ASNA1	GET3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5A1	ATP5F1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5B	ATP5F1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5C1	ATP5F1C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5D	ATP5F1D	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5E	ATP5F1E	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5F1	ATP5PB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5G1	ATP5MC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5G2	ATP5MC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5G3	ATP5MC3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5H	ATP5PD	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5I	ATP5ME	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5J	ATP5PF	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5L	ATP5MG	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATP5S	DMAC2L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ATPIF1	ATP5IF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	AZIN1-AS1	MAILR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	B3GNTL1	QTGAL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	BHLHB9	GPRASP3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	BMT2	SAMTOR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	BOLA3-AS1	BOLA3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	BRWD1-AS2	BRWD1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	BTBD11	ABTB3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	BVES	POPDC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	BVES-AS1	POPDC1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C10orf10	DEPP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C10orf142	LINC02881	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C10orf25	ZNF22-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C10orf76	ARMH3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C10orf82	SPMIP5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C10orf91	LINC02870	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C10orf99	GPR15LG	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf1	CFAP68	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf44	LINC02873	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C11orf45	KCNJ5-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C11orf49	CSTPP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf53	POU2AF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf54	BKGD	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf72	NDUFV1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C11orf74	IFTAP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf80	TOP6BL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf84	SPINDOC	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf88	HOATZ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf94	FREY1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C11orf95	ZFTA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf10	MYG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf29	RLIG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf4	FERRY3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf40	REDIC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf45	NOPCHAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf49	SPRING1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf50	ZC3H11D	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf54	LYLDT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf65	MTRFR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf66	KICS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf73	UQCC6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf74	PLEKHG7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C12orf77	LINC02909	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C14orf159	DGLUCY	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C14orf166	RTRAF	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C14orf177	LINC02914	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C14orf178	SLIRP-OT1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C14orf2	ATP5MJ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C14orf28	DORIP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C14orf37	ARMH4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C15orf39	PRMT2IP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C15orf41	CDIN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C15orf48	COXFA4L3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C15orf53	LINC02694	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C15orf54	LINC02915	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C15orf59	INSYN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C15orf65	PIERCE2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf45	BMERB1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf52	MOSMO	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf58	RUSF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf62	VPS35L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf70	PHAF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf71	DNAAF8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf72	HAPSTR1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf74	CLMB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf87	HDIP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf91	UQCC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C16orf92	FIMP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf49	BACC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf50	PGBDF	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf51	LINC02693	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C17orf53	HROB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf62	CYBC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf64	CHCT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf77	CD300LD-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C17orf80	MTNAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf82	LINC02875	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C17orf97	LIAT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf98	SPMAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C17orf99	IL40	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C18orf25	ARK2N	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C18orf65	ZNF516-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C18orf8	RMC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C19orf24	FAM174C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C19orf48	C19orf48P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	C19orf54	ACTMAP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C19orf57	BRME1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C19orf60	REX1BD	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C19orf66	SHFL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C19orf70	MICOS13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C19orf71	TEKTIP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf100	SPMIP3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf109	AIRIM	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf112	FIRRM	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf123	CZIB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf127	CIROZ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf131	FSAF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf143	LINC02869	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C1orf147	IKBKE-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C1orf158	CFAP107	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf189	CFAP141	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf194	CFAP276	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf195	TMEM51-AS2	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C1orf228	ARMH1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf229	LINC02897	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C1orf27	ODR4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf43	LTAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C1orf61	MIR9-1HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C1orf68	KPLCE	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C20orf194	DNAAF9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C20orf196	SHLD1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C20orf197	MIR646HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C20orf27	ADISSP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C20orf85	CIMIP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C21orf2	CFAP410	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C21orf62	EPCIP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C21orf62-AS1	EPCIP-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C22orf34	MIR3667HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C22orf46	C22orf46P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	C2CD6	CATSPERT	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf16	SPATA31H1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf27B	CDRT15P3	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	C2orf40	ECRG4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf48	RRM2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf49	TSLIG2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf50	CIMIP5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf54	MAB21L4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf70	CIMIP2C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf71	PCARE	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf73	CIMIP6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf74	DEMA1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf82	SNORC	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf83	SLC19A4P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	C2orf88	AKAP19	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C2orf91	LINC02898	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C3orf14	CEP15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C3orf20	FAM194C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C3orf33	MISO1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C3orf35	APRG1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C3orf58	DIPK2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C3orf67	CFAP20DC	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C3orf67-AS1	CFAP20DC-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C3orf84	CIMIP7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C4orf19	PGCKA1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C4orf3	ARLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C4orf32	FAM241A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C4orf45	SPMIP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C4orf47	CFAP96	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C4orf48	NICOL1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C5orf17	LINC02899	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C5orf30	MACIR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C5orf38	IRX2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C5orf42	CPLANE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C5orf49	CFAP90	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C5orf51	RIMOC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C5orf56	CARINH	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C5orf64-AS1	LINC03123	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C5orf66	PITX1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C5orf66-AS1	EPIST	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C6orf106	ILRUN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C6orf201	TEX56P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	C6orf203	MTRES1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C6orf222	BNIP5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C6orf223	LINC03040	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C6orf226	PEX39	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C6orf48	SNHG32	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C6orf99	LINC02901	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C7orf26	INTS15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C7orf31	SPMIP4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C7orf43	TRAPPC14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C7orf49	CYREN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C7orf50	CHLSN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C7orf61	SPACDR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C7orf65	LINC02902	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C7orf69	PKD1L1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C7orf73	STMP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C7orf77	LINC03043	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C8orf37	CFAP418	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C8orf37-AS1	CFAP418-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C8orf4	TCIM	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C8orf49	LINC02905	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C8orf59	RBIS	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C8orf86	LINC03042	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C8orf87	LINC02906	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf106	LINC02913	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf116	PIERCE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf129	FAM120A2P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	C9orf131	SPATA31G1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf135	CFAP95	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf139	LINC02908	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf147	HSDL2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf16	BBLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf170	LINC02872	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf24	SPMIP6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf3	AOPEP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf41-AS1	CARNMT1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf62	LINC02907	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf64	QNG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf66	DOCK8-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	C9orf84	SHOC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	C9orf92	LINC03041	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CACNA1C-AS1	ITFG2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CACNA1C-AS2	ITFG2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CARD17	CARD17P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	CARS	CARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CASC1	DNAI7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CASC10	MIR1915HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CASC4	GOLM2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CBWD1	ZNG1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CBWD2	ZNG1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CBWD3	ZNG1C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CBWD5	ZNG1E	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CBWD6	ZNG1F	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC103	DNAAF19	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC105	TEKTL1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC113	CFAP263	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC114	ODAD1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC115	VMA22	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC129	ITPRID1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC130	YJU2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC151	ODAD3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC153	DRC12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC155	KASH5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC168	LRTM3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC173	CFAP210	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC189	CFAP119	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC36	IHO1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC58	MIX23	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC65	DRC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC84	CENATAC	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CCDC96	CFAP184	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CD3EAP	POLR1G	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CDKN2AIPNL	XTBD1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CDRT1	FBXW10B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CENPBD1	CENPBD1P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	CENPJ	CPAP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CHODL-AS1	LINC03147	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CIR1	CIRSR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CLLU1OS	CLLU1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CLRN1-AS1	SIAH2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CLUAP1	IFT38	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CNTD2	CCNP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	COL4A3BP	CERT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	COLCA2	POU2AF3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CSE1L-AS1	CSE1L-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	CTAGE5	MIA2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CTGF	CCN2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CXorf21	TASL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CXorf36	DIPK2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CXorf40A	EOLA1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CXorf40B	EOLA2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CXorf56	STEEP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CXorf57	RADX	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CYB5RL	CYB5R5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CYHR1	ZFTRAF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	CYR61	CCN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DARS	DARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DARS-AS1	DARS1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	DDX58	RIGI	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DEC1	DELEC1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	DFNB59	PJVK	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DIRC2	SLC49A4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DIRC3-AS1	TESHL	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	DOPEY1	DOP1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DOPEY2	DOP1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DSCR3	VPS26C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DUPD1	DUSP29	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DUSP13	DUSP13B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	DUSP27	STYXL2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	EFCAB1	CLXN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	EFCAB2	DRC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ELMSAN1	MIDEAS	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	EPRS	EPRS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM102A	EEIG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM102B	EEIG2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM104A	VCF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM104B	VCF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM105A	OTULINL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM118A	SIRAL2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM118B	SIRAL1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM122A	PABIR1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM122B	PABIR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM122C	PABIR3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM126A	HYCC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM126B	HYCC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM129A	NIBAN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM129B	NIBAN2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM129C	NIBAN3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM136A	TIMCC	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM153C	FAM153CP	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	FAM155A	NALF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM155B	NALF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM160A1	FHIP1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM160A2	FHIP1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM160B1	FHIP2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM160B2	FHIP2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM166A	CIMIP2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM166B	CIMIP2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM169B	FAM169BP	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	FAM172A	ARB2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM173A	ANTKMT	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM173B	ATPSCKMT	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM183A	CFAP144	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM189A1	ENTREP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM189A2	ENTREP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM189B	ENTREP3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM192A	PSME3IP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM196A	INSYN2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM196B	INSYN2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM198A	GASK1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM198B	GASK1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM19A1	TAFA1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM19A2	TAFA2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM19A3	TAFA3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM19A4	TAFA4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM19A5	TAFA5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM200A	ZBED8L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM200B	ZBED11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM205C	SPATA31F3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM206A	ABITRAM	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM207A	SLX9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM208A	TASOR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM208B	TASOR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM210A	MIMS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM210B	MIMS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM212B	INKA2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM213A	PRXL2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM213B	PRXL2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM214A	ATOSA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM214B	ATOSB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM35A	SHLD2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM45A	DENND10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM46A	TENT5A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM49A	CYRIA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM49B	CYRIB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM57A	TLCD3A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM57B	TLCD3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM58A	CCNQ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM69A	DIPK1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM69B	DIPK1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM69C	DIPK1C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM71A	GARIN4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM71B	GARIN3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM71C	GARIN6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM71D	GARIN2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM71E1	GARIN5A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM71F1	GARIN1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM71F2	GARIN1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM72A	RUMY1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM72B	RUMY2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM72C	RUMY3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM72D	RUMY4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83A	SACK1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83A-AS1	SACK1A-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	FAM83B	SACK1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83C	SACK1C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83C-AS1	SACK1C-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	FAM83D	SACK1D	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83E	SACK1E	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83F	SACK1F	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83G	SACK1G	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM83H	SACK1H	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM84A	LRATD1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM84B	LRATD2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM86C1	FAM86C1P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	FAM92B	CIBAR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM96A	CIAO2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM96B	CIAO2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM98A	TSLIG3A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM98B	TSLIG3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FAM98C	TSLIG3C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FBXO18	FBH1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FCGR1B	FCGR1BP	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	FGFR1OP	CEP43	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FLG-AS1	CCDST	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	FLJ20021	PPP3CA-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	FLJ37453	SPEN-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	FOPNL	CEP20	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FUK	FCSK	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FUT10	POFUT3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	FUT11	POFUT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	G6PC	G6PC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GARS	GARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GAS8	DRC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GATS	CASTOR3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	GBA	GBA1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GDF5OS	GDF5-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	GGT2	GGT2P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	GPR1	CMKLR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GPR182	ACKR5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GPR89A	GPHRA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GPR89B	GPHRB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GRASP	TAMALIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GTDC1	QTMAN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GUCY1A3	GUCY1A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	GVQW2	CCDC28A-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	H1F0	H1-0	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H1FNT	H1-7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H1FOO	H1-8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H1FX	H1-10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H1FX-AS1	H1-10-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	H2AFB3	H2AB3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H2AFJ	H2AJ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H2AFV	H2AZ2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H2AFX	H2AX	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H2AFY	MACROH2A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H2AFY2	MACROH2A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H2AFZ	H2AZ1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H2BFS	H2BC12L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H3F3A	H3-3A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H3F3B	H3-3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	H3F3C	H3-5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HARS	HARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HCG17	HCG18	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	HEXDC	HEXD	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HHLA3	ANKRD13C-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	HIST1H1A	H1-1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H1B	H1-5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H1C	H1-2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H1D	H1-3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H1E	H1-4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H1T	H1-6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AB	H2AC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AC	H2AC6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AD	H2AC7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AE	H2AC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AG	H2AC11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AH	H2AC12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AI	H2AC13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AJ	H2AC14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AK	H2AC15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AL	H2AC16	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2AM	H2AC17	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BB	H2BC3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BC	H2BC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BD	H2BC5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BE	H2BC6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BF	H2BC7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BG	H2BC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BH	H2BC9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BI	H2BC10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BJ	H2BC11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BK	H2BC12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BL	H2BC13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BM	H2BC14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BN	H2BC15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H2BO	H2BC17	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3A	H3C1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3B	H3C2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3C	H3C3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3E	H3C6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3F	H3C7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3G	H3C8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3H	H3C10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3I	H3C11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H3J	H3C12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4A	H4C1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4B	H4C2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4C	H4C3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4D	H4C4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4E	H4C5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4F	H4C6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4H	H4C8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4I	H4C9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4J	H4C11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST1H4L	H4C13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H2AA3	H2AC18	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H2AA4	H2AC19	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H2AB	H2AC21	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H2AC	H2AC20	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H2BE	H2BC21	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H2BF	H2BC18	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H3D	H3C13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H4A	H4C14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST2H4B	H4C15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST3H2A	H2AC25	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST3H2BB	H2BC26	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HIST4H4	H4C16	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HKR1	ZNF875	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HRASLS	PLAAT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HRASLS2	PLAAT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HRASLS5	PLAAT5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	HRAT92	PDGFA-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	HSPB11	IFT25	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IARS	IARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ICK	CILK1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IL1F10	IL38	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IL1RL1	IL33R	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IL1RL2	IL36R	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ILVBL	HACL2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IMPAD1	BPNT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IPP	KLHL27	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IQCA1L	DRC11L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	IQCG	DRC9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ISPD	CRPPA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ISPD-AS1	CRPPA-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	IVNS1ABP	KLHL39	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KARS	KARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KDELC1	POGLUT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KDELC2	POGLUT3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0100	BLTP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0141	DELE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0355	GARRE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0368	ECPAS	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0391	PRORP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0556	KATNIP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0895	MATCAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0895L	MATCAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA0907	KHDC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1024	MINAR1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1024L	MINAR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1109	BLTP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1147	DENND11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1161	MYORG	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1211	CRACD	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1211L	CRACDL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1257	CFAP92	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1324	ELAPOR1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1324L	ELAPOR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1456	TRMT9B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1468	RELCH	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1522	NHSL3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1524	CIP2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1551	RESF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA1841	SANBR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIAA2026	BRD10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KIF1BP	KIFBP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KRBA1	KRABD3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KRBA2	KRABD2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KRBOX1	KRABD1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	KRBOX4	KRABD4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LARS	LARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LEXM	CIMAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LINC00116	MTLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LINC00167	PRDM10-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00211	PIRAT1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00266-1	SEPTIN14P20	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	LINC00266-4P	SEPTIN14P23	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	LINC00271	AHI1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00284	NRAD1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00298	LINC00299	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00337	ICMT-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00346	PRECSIT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00350	TPTE2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00381	LINC00402	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00407	TSC22D1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00443	ARGLU1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00449	LINC01232	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00461	MIR9-2HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00476	ERCC6L2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00500	LINC00499	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00535	CIBAR1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00545	LINC00398	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00551	ARGLU1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00560	LINC00433	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00565	SWINGN	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00599	MIR124-1HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00637	PPP1R13B-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00638	VESTAR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00672	LASP1NB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LINC00683	LINC00908	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00707	LINP1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00843	TIMM23B-AGAP6	prev_symbol	readthrough	qc-fix-v1	2026-12-09
+scimilarity	LINC00866	GOLGA7B-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00884	ATP13A3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00893	EOLA1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00894	EOLA2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00909	ZNF407-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC00982	PRDM16-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01004	KMT2E-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01006	RNF32-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01114	PANTR1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01135	JUN-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01136	BTG2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01137	LITATS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01146	HISLA	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01154	GPR84-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01184	SLC12A2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01185	REL-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01197	LETR1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01230	LINC-ADAIN	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01251	UBE2R2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01260	KCNK15-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01268	MROCKI	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01293	LINC01291	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01323	LINC01324	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01332	LINC01331	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01335	LINC01331	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01336	GCNT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LINC01351	BRINP3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01358	JUN-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01374	LINC00865	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01405	VHRT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01481	PRANCR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01494	CDK5R2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01510	COMETT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01513	ROPN1L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LINC01534	ZNF567-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01558	AFDN-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01568	LOHAN2	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01655	LINC01705	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01693	NTRAS	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01715	TAF12-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01729	LINC00654	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01731	LINC01138	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01764	UCA1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01771	LRP8-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01793	LINC01122	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01799	LINC01798	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01814	LINC00299	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01844	SPRY4-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01857	SAILR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01869	TMEM277P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	LINC01879	LINC00908	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01918	ROSSALIND	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01952	H2AZ2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01974	GOSR2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC01995	LINC01994	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02036	LINC00887	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02056	TNPO1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02060	MIR9-2HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02062	CHD1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02085	RDUR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02158	CCDC13-AS2	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02163	NIHCOLE	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02193	FAM157C	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02206	SMASR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02224	MRPS30-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02234	LINC01340	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02246	ASMER1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02254	LINC00923	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02257	LINC01705	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02302	RRAGAP1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02340	LINC00412	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02451	LINC02450	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02488	MYRACL	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LINC02528	SIMALR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	LOR	LORICRIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LRMP	IRAG2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	LRRC29	FBXL9P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	LRRC6	DNAAF11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MAATS1	CFAP91	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARC1	MTARC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARC2	MTARC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH1	MARCHF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH10	MARCHF10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH11	MARCHF11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH2	MARCHF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH3	MARCHF3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH4	MARCHF4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH5	MARCHF5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH6	MARCHF6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH7	MARCHF7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH8	MARCHF8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARCH9	MARCHF9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MARS	MARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MDM1	SAXO6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	METTL11B	NTMT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	METTL12	CSKMT	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	METTL7A	TMT1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	METTL7B	TMT1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD10	SLC75A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD13A	SLC68A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD14A	SLC71A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD14B	SLC71A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD14C	SLC71A3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	MFSD3	SLC33A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD4A	SLC60A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD4B	SLC60A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD5	SLC61A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MFSD9	SLC67A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MGC32805	SNCAIP-AS3	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	MGEA5	OGA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MINOS1	MICOS10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MIR583HG	CAST	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MIR7515HG	LINC03156	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	MKL1	MRTFA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MKL2	MRTFB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MPP5	PALS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MPP6	PALS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MRPS36	KGD4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MRVI1	IRAG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MRVI1-AS1	IRAG1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	MTSS1L	MTSS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MUM1L1	PWWP3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MUT	MMUT	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	MYLK-AS2	MYLK-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	MYLPF	MYL11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	N6AMT1	HEMK2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NAP1L6	NAP1L6P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	NARFL	CIAO3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NARS	NARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NAT8L	ASPNAT	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NCBP2-AS2	NCBP2AS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NCL	NUCLEOLIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NDUFA4	COXFA4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NDUFA4L2	COXFA4L2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NEPRO	RMP64	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NOTCH2NL	NOTCH2NLA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NOV	CCN3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	NUPL2	NUP42	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ODF3	CIMAP1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ODF3B	CIMAP1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ODF3L1	CIMAP1C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ODF3L2	CIMAP1D	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ORAOV1	LTO1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	OSMR-AS1	OSMR-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	PALM2-AKAP2	PALM2AKAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PAPD4	TENT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PAPD5	TENT4B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PAPD7	TENT4A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PARD3-AS1	PARD3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	PAXIP1-AS1	PAXIP1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	PDZD3	NHERF4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PHB	PHB1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PHEX-AS1	PTCHD1-AS	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	PIFO	CIMAP3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PIH1D3	DNAAF6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PIK3IP1-AS1	PIK3IP1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	PLA2G16	PLAAT3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PPP1R32	SAXO4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PPP5D1	PPP5D1P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	PQLC1	SLC66A2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PQLC2	SLC66A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PQLC2L	SLC66A1LP	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	PQLC3	SLC66A3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PRPF4B	PRP4K	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	PRR26	DIP2C-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	PRR34-AS1	MIRLET7BHG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	PTPRD-AS2	PTPRD-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RAB30-AS1	RAB30-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RARRES3	PLAAT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	RARS	RARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	RFWD2	COP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	RFX3-AS1	RFX3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RGPD4-AS1	RGPD4-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RNASEH1-AS1	RNASEH1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RNF139-AS1	RNF139-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RNF165	ARK2C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	RNF219	OBI1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	RNF219-AS1	OBI1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RPL34-AS1	RPL34-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	RRNAD1	METTL25B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	RRS1-AS1	RRS1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SARS	SARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SDCCAG3	ENTR1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPSECS-AS1	SEPSECS-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SEPT1	SEPTIN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT10	SEPTIN10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT11	SEPTIN11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT12	SEPTIN12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT14	SEPTIN14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT2	SEPTIN2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT3	SEPTIN3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT4	SEPTIN4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT4-AS1	SEPTIN4-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SEPT5	SEPTIN5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT6	SEPTIN6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT7	SEPTIN7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT7-AS1	SEPTIN7-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SEPT8	SEPTIN8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SEPT9	SEPTIN9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SH3D21	MNMIP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SHANK2-AS2	SHANK2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SKIV2L	SKIC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SKIV2L2	MTREX	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SLC22A18	SLC67A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SLC22A18AS	SLC67A1-AS	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SLC26A10	SLC26A10P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	SLC2A1-AS1	SLC2A1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SLC35C2	SLC35H1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SLC35E2	SLC35E2A	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	SLC9A3R1	NHERF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SLC9A3R2	NHERF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SMC2-AS1	SMC2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SMIM11A	SMIM11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SMIM27	TZMP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SMIM4	UQCC5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SMIM6	ERLN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SOGA1	MTCL2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SOGA3	MTCL3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SPACA6P-AS	SPACA6-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SPATA5	AFG2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SPATA5L1	AFG2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SPERT	CBY2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SRP14-AS1	SRP14-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SSFA2	ITPRID2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	SSPO	SSPOP	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	SSSCA1	ZNRD2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ST5	DENND2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	STAM-AS1	STAM-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	STK19	WHR1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	STK4-AS1	STK4-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	STX17-AS1	NAMA	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	SUCLG2-AS1	SUCLG2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	TARS	TARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TARSL2	TARS3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TAZ	TAFAZZIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TBC1D29	TBC1D29P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	TBRG1	FYRD1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TBRG4	FASTKD4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TCP10	TCP10L3	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	TCTE1	DRC5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TCTE3	DYNLT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TCTEX1D1	DYNLT5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TCTEX1D2	DYNLT2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TCTEX1D4	DYNLT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TDGF1	CRIPTO	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TEPP	SPMIP8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TEX33	CIMIP4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TEX37	SPMIP9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TEX43	SPMIP10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TEX45	SAXO5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TEX49	SPMIP11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	THEG	SPMAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	THEGL	SPMAP2L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TIAF1	MYO18A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TLDC1	MEAK7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TM4SF19-TCTEX1D2	TM4SF19-DYNLT2B	prev_symbol	readthrough	qc-fix-v1	2026-12-09
+scimilarity	TMCC1-AS1	TMCC1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	TMCO3	SLC9D1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM104	SLC38A12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM110-MUSTN1	STIMATE-MUSTN1	prev_symbol	readthrough	qc-fix-v1	2026-12-09
+scimilarity	TMEM136	TLCD5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM159	LDAF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM161B-AS1	TMEM161B-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	TMEM173	STING1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM189	PEDS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM189-UBE2V1	PEDS1-UBE2V1	prev_symbol	readthrough	qc-fix-v1	2026-12-09
+scimilarity	TMEM19	FAABTP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM199	VMA12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM2	CEMIP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM206	PACC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM211	LHFPL7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM241	SLC35D4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM246	PGAP4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM249	CATSPERQ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM251	LYSET	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM262	CATSPERH	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM30A	CDC50A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM30B	CDC50B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM5	RXYLT1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM55A	PIP4P2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM55B	PIP4P1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM56	TLCD4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM56-RWDD3	TLCD4-RWDD3	prev_symbol	readthrough	qc-fix-v1	2026-12-09
+scimilarity	TMEM57	MACO1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM88B	TMEM278	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM8A	PGAP6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TMEM99	KRT10-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	TNFAIP8L1	TIPE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TNFAIP8L2	TIPE2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TNFAIP8L3	TIPE3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TNKS1BP1	CNOT12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TNKS2-AS1	TNKS2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	TOLLIP-AS1	TOLLIP-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	TRAF3IP1	IFT54	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TRMT12	TYW2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TROVE2	RO60	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TSPEAR-AS2	TSPEAR-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	TSTA3	GFUS	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TSTD3	TSTD3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	TTC25	ODAD4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TTC26	IFT56	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TTC30A	IFT70A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TTC30B	IFT70B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TTC37	SKIC3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	TWISTNB	POLR1F	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	UBA6-AS1	UBA6-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	UBE2E2-AS1	UBE2E2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	UBE2Q2L	UBE2Q2P16	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	UBL7-AS1	UBL7-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	UBR5-AS1	UBR5-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	UBXN10-AS1	PLA2G2C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	UCHL1-AS1	UCHL1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	UHRF1BP1	BLTP3A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	UHRF1BP1L	BLTP3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	URB1-AS1	URB1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	USMG5	ATP5MK	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	USP12-AS2	USP12-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	USP27X-AS1	USP27X-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	USP41	USP41P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	USP46-AS1	USP46-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	VARS	VARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	VNN3	VNN3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	WARS	WARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDR11-AS1	WDR11-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	WDR34	DYNC2I2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDR60	DYNC2I1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDR61	SKIC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDR63	DNAI3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDR66	CFAP251	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDR78	DNAI4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDR92	DNAAF10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WDYHV1	NTAQ1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WISP1	CCN4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WISP2	CCN5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WISP3	CCN6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	WRB	GET1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	YAE1D1	YAE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	YARS	YARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	YTHDF3-AS1	YTHDF3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	Z97832.2	SCUBE3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ZADH2	PTGR3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZBED6CL	ZBED10P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+scimilarity	ZBED9	SCAND3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZBTB8OS	TSLIG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZCCHC11	TUT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZCCHC6	TUT7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZNF131	ZBTB35	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZNF197-AS1	ZKSCAN7-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ZNF32-AS3	ZNF32-AS2	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ZNF330	NOAZFP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZNF582-AS1	ZNF582-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+scimilarity	ZNF720	KRABD5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZNRD1	POLR1H	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+scimilarity	ZUFSP	ZUP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	AC006160.1	MED28-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC006369.1	CDC42EP3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC010503.4	DENND1C-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC016831.7	LINC00513	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC020916.1	ZSWIM4-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC022211.2	MIF4GD-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC023157.3	AMN1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC060780.1	BRCA1-OT1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC078883.3	ITGA6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC092490.1	LINC02972	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC092683.1	APPAT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC104653.1	ACTR3-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AC104958.2	SNTB1-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	ADAL	MAPDA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	AES	TLE5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	AL353759.1	H2BC6-AS1	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AL354696.2	KBTBD6-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AL683807.1	LINC02968	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	AL928654.1	MTA1-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	ALS2CR12	FLACC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	AP002387.2	DHCR7-DT	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	ARNTL	BMAL1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	ATP5S	DMAC2L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	AZIN1-AS1	MAILR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	BHLHB9	GPRASP3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	BOLA3-AS1	BOLA3-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	C10orf91	LINC02870	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	C11orf1	CFAP68	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C11orf80	TOP6BL	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C12orf45	NOPCHAP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C12orf65	MTRFR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C12orf73	UQCC6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C15orf41	CDIN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C15orf48	COXFA4L3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C15orf53	LINC02694	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	C16orf45	BMERB1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C16orf74	CLMB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C19orf57	BRME1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C1orf131	FSAF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C1orf61	MIR9-1HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	C20orf197	MIR646HG	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	C21orf62-AS1	EPCIP-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	C22orf46	C22orf46P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+azimuth	C2orf40	ECRG4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C2orf88	AKAP19	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C3orf33	MISO1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C5orf30	MACIR	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C6orf48	SNHG32	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	C8orf37	CFAP418	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C9orf24	SPMIP6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	C9orf47	S1PR3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	CACNA1C-AS1	ITFG2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	CACNA1C-AS2	ITFG2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	CASTOR3	CASTOR3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+azimuth	CCDC168	LRTM3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	CCDC65	DRC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	CENPJ	CPAP	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	CLUAP1	IFT38	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	CXorf57	RADX	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	DARS-AS1	DARS1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	FAM102A	EEIG1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM129A	NIBAN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM129C	NIBAN3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM172A	ARB2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM198B	GASK1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM19A1	TAFA1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM200A	ZBED8L	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM213A	PRXL2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM214A	ATOSA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM49A	CYRIA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM69B	DIPK1B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM83G	SACK1G	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FAM84B	LRATD2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	FUT11	POFUT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	GRASP	TAMALIN	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H1F0	H1-0	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H1FX	H1-10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H2AFJ	H2AJ	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H2AFX	H2AX	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H2AFY	MACROH2A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H2AFZ	H2AZ1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H3F3A	H3-3A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	H3F3B	H3-3B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H1A	H1-1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H1B	H1-5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H1C	H1-2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H1D	H1-3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H1E	H1-4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AB	H2AC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AC	H2AC6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AE	H2AC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AG	H2AC11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AH	H2AC12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AI	H2AC13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AJ	H2AC14	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2AK	H2AC15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BB	H2BC3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BC	H2BC4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BD	H2BC5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BF	H2BC7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BG	H2BC8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BH	H2BC9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BJ	H2BC11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BN	H2BC15	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H2BO	H2BC17	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H3A	H3C1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H3F	H3C7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H3H	H3C10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H4B	H4C2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H4C	H4C3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H4D	H4C4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H4F	H4C6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST1H4H	H4C8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST2H2AC	H2AC20	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST2H2BE	H2BC21	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST2H3D	H3C13	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HIST3H2A	H2AC25	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	HRASLS2	PLAAT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	IPP	KLHL27	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	ISPD	CRPPA	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	IVNS1ABP	KLHL39	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	KDELC2	POGLUT3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	KIAA0355	GARRE1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	KIAA1324	ELAPOR1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	KIAA1324L	ELAPOR2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	KIAA1551	RESF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	KIAA2026	BRD10	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	LEXM	CIMAP2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	LINC00167	PRDM10-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC002481	LINC02481	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC00476	ERCC6L2-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC00565	SWINGN	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC00672	LASP1NB	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	LINC01137	LITATS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC01146	HISLA	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC01238	LINC01237	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC01336	GCNT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	LINC01481	PRANCR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC01534	ZNF567-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC01771	LRP8-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC01857	SAILR	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LINC01918	ROSSALIND	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	LRMP	IRAG2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	LRRC6	DNAAF11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MARC1	MTARC1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MARC2	MTARC2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MARCH1	MARCHF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MARCH2	MARCHF2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MARCH3	MARCHF3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MARCH9	MARCHF9	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MDM1	SAXO6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	METTL7A	TMT1A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MFSD4A	SLC60A1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MPP6	PALS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	MRVI1-AS1	IRAG1-AS1	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	MTSS1L	MTSS2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	N6AMT1	HEMK2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	PAXIP1-AS1	PAXIP1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	PIK3IP1-AS1	PIK3IP1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	PLA2G16	PLAAT3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	PPP5D1	PPP5D1P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+azimuth	PRPF4B	PRP4K	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	RARRES3	PLAAT4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	RNF139-AS1	RNF139-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	RNF165	ARK2C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	RNF219	OBI1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	RPL34-AS1	RPL34-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	RRS1-AS1	RRS1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	SEPT1	SEPTIN1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SEPT11	SEPTIN11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SEPT4	SEPTIN4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SEPT6	SEPTIN6	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SEPT7	SEPTIN7	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SLC2A1-AS1	SLC2A1-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	SLC9A3R1	NHERF1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SMIM11A	SMIM11	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SMIM25	PELATON	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	SMIM27	TZMP1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	SPATA5	AFG2A	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	STAM-AS1	STAM-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	STX17-AS1	NAMA	alias_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	SUCLG2-AS1	SUCLG2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	TARSL2	TARS3	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TCTE3	DYNLT2	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TCTEX1D2	DYNLT2B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TEPP	SPMIP8	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TMEM161B-AS1	TMEM161B-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	TMEM30B	CDC50B	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TMEM56	TLCD4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TNKS1BP1	CNOT12	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TNKS2-AS1	TNKS2-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	TTC26	IFT56	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	TWISTNB	POLR1F	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	UBA6-AS1	UBA6-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	UBXN10-AS1	PLA2G2C	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	USP46-AS1	USP46-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	VNN3	VNN3P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+azimuth	WARS	WARS1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	WDR11-AS1	WDR11-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	WDR60	DYNC2I1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	WDR66	CFAP251	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	WDR78	DNAI4	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	WRB	GET1	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09
+azimuth	ZBED6CL	ZBED10P	prev_symbol	pseudogene	qc-fix-v1	2026-12-09
+azimuth	ZNF582-AS1	ZNF582-DT	prev_symbol	RNA, long non-coding	qc-fix-v1	2026-12-09
+azimuth	ZNF720	KRABD5	prev_symbol	gene with protein product	qc-fix-v1	2026-12-09

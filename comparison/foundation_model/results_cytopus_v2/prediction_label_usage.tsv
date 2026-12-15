@@ -1,0 +1,247 @@
+method	original_label	cl_id	cytopus	mapping_status	mapping_source	n_cells	n_evaluated	n_out_of_domain_root	evaluation_fraction
+azimuth_pbmcref	ASDC	CL:0017009	AS-DC	mapped	native_tableS5_direct	844	844	0	1.0
+azimuth_pbmcref	B intermediate	CL:0000785	B	mapped	native_tableS5_direct	104971	104933	0	0.9996379952558325
+azimuth_pbmcref	B memory	CL:0000787	B-memory	mapped	native_tableS5_direct	72704	72687	0	0.9997661751760564
+azimuth_pbmcref	B naive	CL:0000788	B-naive	mapped	native_tableS5_direct	201783	201692	0	0.9995490204823995
+azimuth_pbmcref	CD14 Mono	CL:0002057	c-mono	mapped	native_tableS5_direct	771669	767618	0	0.9947503398477845
+azimuth_pbmcref	CD16 Mono	CL:0002396	nc-mono	mapped	native_tableS5_direct	119200	118958	0	0.9979697986577181
+azimuth_pbmcref	CD4 CTL	CL:0000934	CD4-T	mapped	native_tableS5_direct	33507	33493	0	0.9995821768585669
+azimuth_pbmcref	CD4 Naive	CL:0000895	CD4-T-naive	mapped	native_tableS5_direct	211798	211609	0	0.9991076402987753
+azimuth_pbmcref	CD4 Proliferating	CL:4033075	CD4-T	mapped	native_tableS5_direct	20140	20136	0	0.9998013902681231
+azimuth_pbmcref	CD4 TCM	CL:0000904	CD4-TCM	mapped	native_tableS5_direct	1269111	1267847	0	0.9990040272285088
+azimuth_pbmcref	CD4 TEM	CL:0000905	CD4-TEM	mapped	native_tableS5_direct	50416	50366	0	0.9990082513487781
+azimuth_pbmcref	CD8 Naive	CL:0000900	CD8-T-naive	mapped	native_tableS5_direct	188487	188439	0	0.9997453405274634
+azimuth_pbmcref	CD8 Proliferating	CL:4033074	CD8-T	mapped	native_tableS5_direct	5301	5301	0	1.0
+azimuth_pbmcref	CD8 TCM	CL:0000907	CD8-TCM	mapped	native_tableS5_direct	84811	84767	0	0.9994811993727228
+azimuth_pbmcref	CD8 TEM	CL:0000913	CD8-T	mapped	native_tableS5_direct	510482	509873	0	0.9988070098455969
+azimuth_pbmcref	Eryth	CL:0000764	ERY	mapped	native_tableS5_direct	4345	2742	0	0.6310701956271576
+azimuth_pbmcref	HSPC	CL:0008001	Blood	mapped	native_tableS5_direct	7922	7824	0	0.9876293865185559
+azimuth_pbmcref	ILC	CL:0001065	ILC	mapped	native_tableS5_direct	9323	9305	0	0.9980692910007508
+azimuth_pbmcref	MAIT	CL:0000940	MAIT	mapped	native_tableS5_direct	51646	51630	0	0.9996901986601092
+azimuth_pbmcref	NK	CL:0000623	NK	mapped	native_tableS5_plus_v2_override	477641	477337	0	0.9993635387246907
+azimuth_pbmcref	NK Proliferating	CL:4033071	NK_proliferating	mapped	native_tableS5_direct	25776	25772	0	0.999844816883923
+azimuth_pbmcref	NK_CD56bright	CL:0000938	CD56bright-NK	mapped	native_tableS5_direct	20074	20074	0	1.0
+azimuth_pbmcref	Plasmablast	CL:0000980	plasma-blast	mapped	native_tableS5_direct	25671	25669	0	0.9999220910755326
+azimuth_pbmcref	Platelet	CL:0000233	PL	mapped	native_tableS5_direct	25168	8196	0	0.3256516211061666
+azimuth_pbmcref	Treg	CL:0000815	Treg	mapped	native_tableS5_direct	27105	27000	0	0.9961261759822911
+azimuth_pbmcref	cDC1	CL:0002394	cDC1	mapped	native_tableS5_direct	2639	2639	0	1.0
+azimuth_pbmcref	cDC2	CL:0002399	cDC2	mapped	native_tableS5_direct	28283	28265	0	0.9993635752925786
+azimuth_pbmcref	dnT	CL:0000935	T	mapped	native_tableS5_direct	6980	6975	0	0.9992836676217765
+azimuth_pbmcref	gdT	CL:0000798	gdT	mapped	native_tableS5_direct	61079	61064	0	0.9997544164115326
+azimuth_pbmcref	pDC	CL:0000784	p-DC	mapped	native_tableS5_direct	12241	12232	0	0.9992647659504943
+celltypist_immune	Age-associated B cells	CL:4033094	B	mapped	native_tableS5_direct	21115	21115	0	1.0
+celltypist_immune	Alveolar macrophages	CL:0000583	M	mapped	native_tableS5_direct	11245	7621	0	0.6777234326367274
+celltypist_immune	CD16+ NK cells	CL:0000939	CD56dim-NK	mapped	native_tableS5_direct	499598	499014	0	0.9988310601723785
+celltypist_immune	CD16- NK cells	CL:0000938	CD56bright-NK	mapped	native_tableS5_direct	226	223	0	0.9867256637168141
+celltypist_immune	Classical monocytes	CL:0000860	c-mono	mapped	native_tableS5_direct	744094	743427	0	0.9991036078774993
+celltypist_immune	DC1	CL:0002394	cDC1	mapped	native_tableS5_direct	1967	1967	0	1.0
+celltypist_immune	DC2	CL:0002399	cDC2	mapped	native_tableS5_direct	30854	30833	0	0.9993193751215401
+celltypist_immune	Double-positive thymocytes	CL:0000809	T	mapped	native_tableS5_direct	6182	6182	0	1.0
+celltypist_immune	HSC/MPP	CL:0008001	Blood	mapped	native_tableS5_direct	6344	6257	0	0.9862862547288777
+celltypist_immune	ILC3	CL:0001078	ILC	mapped	native_tableS5_direct	723	723	0	1.0
+celltypist_immune	Intermediate macrophages	CL:0000235	M	mapped	native_tableS5_direct	7420	7363	0	0.9923180592991914
+celltypist_immune	Late erythroid	CL:0000764	ERY	mapped	native_tableS5_direct	1238	101	0	0.0815831987075929
+celltypist_immune	MAIT cells	CL:0000940	MAIT	mapped	native_tableS5_direct	55383	55374	0	0.9998374952602784
+celltypist_immune	Macrophages	CL:0000235	M	mapped	native_tableS5_direct	2564	2490	0	0.9711388455538221
+celltypist_immune	Mast cells	CL:0000097	Blood	out_of_domain	native_tableS5_direct	57	5	5	0.08771929824561403
+celltypist_immune	Megakaryocyte precursor	CL:0000553	Blood	mapped	native_tableS5_direct	199	199	0	1.0
+celltypist_immune	Megakaryocyte-erythroid-mast cell progenitor	CL:0000050	Blood	mapped	native_tableS5_direct	216	216	0	1.0
+celltypist_immune	Megakaryocytes/platelets	CL:0000556	PL	mapped	native_tableS5_direct	19077	2674	0	0.14016878964197724
+celltypist_immune	Memory B cells	CL:0000787	B-memory	mapped	native_tableS5_direct	135484	135456	0	0.9997933335301585
+celltypist_immune	Migratory DCs	CL:4047054	DC	mapped	native_tableS5_direct	530	530	0	1.0
+celltypist_immune	Monocytes	CL:0000576	mono	mapped	native_tableS5_direct	273	271	0	0.9926739926739927
+celltypist_immune	Myelocytes	CL:0002193	Blood	mapped	native_tableS5_direct	2386	2386	0	1.0
+celltypist_immune	NK cells	CL:0000623	NK	mapped	native_tableS5_direct	27734	27733	0	0.9999639431744429
+celltypist_immune	NKT cells	CL:0000814	NKT	mapped	native_tableS5_direct	769	769	0	1.0
+celltypist_immune	Naive B cells	CL:0000788	B-naive	mapped	native_tableS5_direct	228919	228765	0	0.9993272729655468
+celltypist_immune	Non-classical monocytes	CL:0000875	nc-mono	mapped	native_tableS5_direct	130212	130083	0	0.9990093078978896
+celltypist_immune	Plasma cells	CL:0000786	PB	mapped	native_tableS5_direct	19617	19615	0	0.9998980476117653
+celltypist_immune	Plasmablasts	CL:0000980	plasma-blast	mapped	native_tableS5_direct	6932	6931	0	0.9998557414887478
+celltypist_immune	Proliferative germinal center B cells	CL:0000844	B	mapped	native_tableS5_direct	1527	1526	0	0.9993451211525868
+celltypist_immune	Regulatory T cells	CL:0000815	Treg	mapped	native_tableS5_direct	77675	77639	0	0.9995365304151915
+celltypist_immune	T(agonist)	CL:0000084	T	mapped	native_tableS5_direct	2070	2070	0	1.0
+celltypist_immune	Tcm/Naive cytotoxic T cells	CL:0000625	CD8-T	mapped	native_tableS5_plus_v2_override	220653	220626	0	0.9998776359260921
+celltypist_immune	Tcm/Naive helper T cells	CL:0000624	CD4-T	mapped	native_tableS5_plus_v2_override	1388567	1386527	0	0.9985308595120005
+celltypist_immune	Tem/Effector helper T cells	CL:0001044	CD4-TEM	mapped	native_tableS5_direct	168161	168030	0	0.9992209846516137
+celltypist_immune	Tem/Temra cytotoxic T cells	CL:0000909	CD8-T	mapped	native_tableS5_direct	415546	415171	0	0.9990975728318886
+celltypist_immune	Tem/Trm cytotoxic T cells	CL:0000909	CD8-T	mapped	native_tableS5_direct	181834	181657	0	0.9990265846871322
+celltypist_immune	pDC	CL:0000784	p-DC	mapped	native_tableS5_direct	13726	13718	0	0.9994171645053184
+panhuman_azimuth	ASDC	CL:0017009	AS-DC	mapped	curated_cl_override	2	2	0	1.0
+panhuman_azimuth	Agonist T cell	CL:0000084	T	mapped	tableS5_cl_exact	5	5	0	1.0
+panhuman_azimuth	Alveolar macrophage	CL:0000583	M	mapped	curated_cl_override	3449	2150	0	0.6233690924905769
+panhuman_azimuth	CD14 monocyte	CL:0001054	c-mono	mapped	tableS5_cl_exact	636512	635940	0	0.9991013523704187
+panhuman_azimuth	CD14/CD16 monocyte	CL:0002393	i-mono	mapped	tableS5_cl_exact	76347	75884	0	0.9939355835854716
+panhuman_azimuth	CD16 NK cell	CL:0000939	CD56dim-NK	mapped	tableS5_cl_exact	373567	373360	0	0.9994458825324507
+panhuman_azimuth	CD16 monocyte	CL:0000576	nc-mono	mapped	curated_native_override	94482	94410	0	0.9992379500857306
+panhuman_azimuth	CD56 NK cell	CL:0000938	CD56bright-NK	mapped	tableS5_cl_exact	98481	98381	0	0.9989845757049584
+panhuman_azimuth	CD8aa+ T cell	CL:0000084	CD8-T	mapped	curated_native_override	11	11	0	1.0
+panhuman_azimuth	CLP	CL:0000051	Blood	mapped	cl_is_a_ancestor	8	8	0	1.0
+panhuman_azimuth	CXCL13 exhausted CD8 T cell	CL:0020031	CD8-T	mapped	cl_is_a_ancestor	7	7	0	1.0
+panhuman_azimuth	Capillary EC	CL:0002144	Blood	out_of_domain	explicit_root_fallback	1	0	0	0.0
+panhuman_azimuth	Cycling B	CL:4033068	B	mapped	cl_is_a_ancestor	23	23	0	1.0
+panhuman_azimuth	Cycling T/NK cell	CL:0000542	TNK_proliferating	mapped	curated_native_override	53341	53334	0	0.9998687688644757
+panhuman_azimuth	Cycling macrophage	CL:4033076	M	mapped	cl_is_a_ancestor	1	1	0	1.0
+panhuman_azimuth	DIAPH3+ macrophage	CL:0000235	M	mapped	curated_cl_override	2	2	0	1.0
+panhuman_azimuth	Double negative T cell	CL:0002489	T	mapped	tableS5_cl_exact	38	37	0	0.9736842105263158
+panhuman_azimuth	Early SOX4+ erythroblast	CL:0000765	ERY	mapped	curated_cl_override	95	92	0	0.968421052631579
+panhuman_azimuth	Endothelial‑mesenchymal transition EC	CL:0000115	Blood	out_of_domain	explicit_root_fallback	1	1	1	1.0
+panhuman_azimuth	EoBaMa Progenitor	CL:0002191	Blood	mapped	cl_is_a_ancestor	4	3	0	0.75
+panhuman_azimuth	False			unassigned	unmapped	186759	0	0	0.0
+panhuman_azimuth	Fetal HBG+ erythrocyte	CL:0000232	ERY	mapped	tableS5_cl_exact	2204	943	0	0.4278584392014519
+panhuman_azimuth	G2/M phase myeloid cell	CL:4033081	M	mapped	cl_is_a_ancestor	4107	4106	0	0.9997565132700268
+panhuman_azimuth	GMP	CL:0000557	Blood	mapped	curated_cl_override	5	5	0	1.0
+panhuman_azimuth	GZMB CD8 T cell	CL:0000794	CD8-T	mapped	tableS5_cl_exact	342025	341755	0	0.9992105840216359
+panhuman_azimuth	GZMK CD8 T cell	CL:4052021	CD8-T	mapped	cl_is_a_ancestor	203078	202772	0	0.9984931898088419
+panhuman_azimuth	GZMK cytotoxic CD4 T cell	CL:0000934	CD4-T	mapped	tableS5_cl_exact	9	9	0	1.0
+panhuman_azimuth	Germinal center B cell	CL:0000844	B	mapped	cl_is_a_ancestor	1695	1695	0	1.0
+panhuman_azimuth	HSC	CL:0000037	Blood	mapped	tableS5_cl_exact	7330	7219	0	0.9848567530695771
+panhuman_azimuth	Hofbauer cell	CL:3000001	M	mapped	cl_is_a_ancestor	42	42	0	1.0
+panhuman_azimuth	ILC	CL:0001065	ILC	mapped	tableS5_cl_exact	181	179	0	0.988950276243094
+panhuman_azimuth	INF-activated T cell	CL:0000084	T	mapped	tableS5_cl_exact	159	158	0	0.9937106918238994
+panhuman_azimuth	Intermediate EPCAM+ erythroblast	CL:0000765	ERY	mapped	curated_cl_override	69	58	0	0.8405797101449275
+panhuman_azimuth	KLRB1 CD8 T cell	CL:0000625	CD8-T	mapped	tableS5_cl_exact	94	94	0	1.0
+panhuman_azimuth	KLRB1 cytotoxic CD4 T	CL:0000934	CD4-T	mapped	tableS5_cl_exact	963	962	0	0.9989615784008308
+panhuman_azimuth	LYVE1 macrophage	CL:0000235	M	mapped	curated_cl_override	789	758	0	0.9607097591888466
+panhuman_azimuth	Late hemoglobin+ erythroblast	CL:0000765	ERY	mapped	curated_cl_override	140	43	0	0.30714285714285716
+panhuman_azimuth	Lymphatic EC	CL:0002138	Blood	out_of_domain	explicit_root_fallback	1	0	0	0.0
+panhuman_azimuth	M1 macrophage	CL:0000863	M	mapped	cl_is_a_ancestor	1968	1219	0	0.619410569105691
+panhuman_azimuth	MAIT cell	CL:0000940	MAIT	mapped	tableS5_cl_exact	63439	63405	0	0.9994640520815271
+panhuman_azimuth	MEP	CL:0000050	Blood	mapped	tableS5_cl_exact	8	8	0	1.0
+panhuman_azimuth	MMP1+ fibroblast	CL:0000057	Blood	out_of_domain	explicit_root_fallback	1	0	0	0.0
+panhuman_azimuth	MPP	CL:0000837	Blood	mapped	cl_is_a_ancestor	10	10	0	1.0
+panhuman_azimuth	Mast cell	CL:0000097	Blood	out_of_domain	curated_cl_override	30	18	18	0.6
+panhuman_azimuth	Memory B cell	CL:0000787	B-memory	mapped	tableS5_cl_exact	176022	175971	0	0.9997102634897911
+panhuman_azimuth	Memory CD4 T cell	CL:0000897	CD4-T	mapped	tableS5_cl_exact	515476	515197	0	0.999458752686837
+panhuman_azimuth	Memory T cell	CL:0000813	T	mapped	cl_is_a_ancestor	29	29	0	1.0
+panhuman_azimuth	Microglia	CL:0000129	M	mapped	cl_is_a_ancestor	136	135	0	0.9926470588235294
+panhuman_azimuth	MkP	CL:0000553	Blood	mapped	curated_cl_override	2	1	0	0.5
+panhuman_azimuth	Monocyte/DC	CL:0011031	DC	mapped	cl_is_a_ancestor	187	187	0	1.0
+panhuman_azimuth	Naive B cell	CL:0000788	B-naive	mapped	tableS5_cl_exact	189049	188982	0	0.9996455945284027
+panhuman_azimuth	Naive CD4 T cell	CL:0000895	CD4-T-naive	mapped	tableS5_cl_exact	894121	893388	0	0.9991802004426694
+panhuman_azimuth	Naive CD8 T cell	CL:0000900	CD8-T-naive	mapped	tableS5_cl_exact	214382	214321	0	0.999715461186107
+panhuman_azimuth	Naive T cell	CL:0000898	T-naive	mapped	tableS5_cl_exact	680	669	0	0.9838235294117647
+panhuman_azimuth	Neutrophil	CL:0000775	neutro	mapped	tableS5_cl_exact	1519	1503	0	0.989466754443713
+panhuman_azimuth	Neutrophil precursor	CL:0000834	neutro	mapped	curated_cl_override	44	44	0	1.0
+panhuman_azimuth	Osteoclast	CL:0000092	M	mapped	cl_is_a_ancestor	1	1	0	1.0
+panhuman_azimuth	Plasma cell	CL:0000786	PB	mapped	tableS5_cl_exact	28611	28603	0	0.9997203872636399
+panhuman_azimuth	Platelet	CL:0000233	PL	mapped	tableS5_cl_exact	20279	3467	0	0.17096503772375363
+panhuman_azimuth	Pre-cDC	CL:0002010	DC	mapped	curated_cl_override	2	2	0	1.0
+panhuman_azimuth	Pre-pDC	CL:0002031	Blood	mapped	cl_is_a_ancestor	2	2	0	1.0
+panhuman_azimuth	PreB cell	CL:0000817	B	mapped	cl_is_a_ancestor	13	12	0	0.9230769230769231
+panhuman_azimuth	ProB cell	CL:0000826	Blood	mapped	cl_is_a_ancestor	127	127	0	1.0
+panhuman_azimuth	Renal epithelial cell - Loop of Henle	CL:1000909	Blood	out_of_domain	explicit_root_fallback	1	0	0	0.0
+panhuman_azimuth	S phase myeloid cell	CL:4033081	M	mapped	cl_is_a_ancestor	2	2	0	1.0
+panhuman_azimuth	Steroidogenic cell	CL:1001601	Blood	out_of_domain	explicit_root_fallback	1	1	1	1.0
+panhuman_azimuth	Tfh cell	CL:0002038	CD4-T	mapped	tableS5_cl_exact	734	733	0	0.9986376021798365
+panhuman_azimuth	Tissue-resident NK cell	CL:0000623	NK	mapped	tableS5_cl_exact	7	7	0	1.0
+panhuman_azimuth	Treg cell	CL:0000815	Treg	mapped	tableS5_cl_exact	81248	81191	0	0.9992984442693974
+panhuman_azimuth	Unassigned			unassigned	unmapped	35303	0	0	0.0
+panhuman_azimuth	Venous EC	CL:0002543	Blood	out_of_domain	explicit_root_fallback	4	4	4	1.0
+panhuman_azimuth	abT (entry) cell	CL:0000789	abT	mapped	tableS5_cl_exact	5183	5049	0	0.9741462473470963
+panhuman_azimuth	cDC1	CL:0002394	cDC1	mapped	tableS5_cl_exact	2615	2611	0	0.998470363288719
+panhuman_azimuth	cDC2	CL:0002399	cDC2	mapped	curated_cl_override	48163	48139	0	0.9995016921703382
+panhuman_azimuth	gdT cell	CL:0000798	gdT	mapped	tableS5_cl_exact	50048	50036	0	0.9997602301790282
+panhuman_azimuth	mregDC	CL:0000451	DC	mapped	tableS5_cl_exact	609	608	0	0.9983579638752053
+panhuman_azimuth	pDC	CL:0000784	p-DC	mapped	tableS5_cl_exact	15034	15026	0	0.9994678728216043
+scimilarity_native	B cell	CL:0000236	B	mapped	tableS5_cl_exact	134325	134304	0	0.9998436627582357
+scimilarity_native	CD14-low, CD16-positive monocyte	CL:0002396	nc-mono	mapped	tableS5_cl_exact	16946	16935	0	0.999350879263543
+scimilarity_native	CD14-positive monocyte	CL:0001054	c-mono	mapped	tableS5_cl_exact	489165	488950	0	0.9995604755041755
+scimilarity_native	CD14-positive, CD16-positive monocyte	CL:0002397	i-mono	mapped	curated_cl_override	587	418	0	0.7120954003407155
+scimilarity_native	CD16-negative, CD56-bright natural killer cell, human	CL:0000938	CD56bright-NK	mapped	tableS5_cl_exact	23612	23580	0	0.9986447569032695
+scimilarity_native	CD16-positive, CD56-dim natural killer cell, human	CL:0000939	CD56dim-NK	mapped	tableS5_cl_exact	299512	299318	0	0.9993522797083255
+scimilarity_native	CD1c-positive myeloid dendritic cell	CL:0002399	cDC2	mapped	curated_cl_override	31	31	0	1.0
+scimilarity_native	CD4-positive helper T cell	CL:0000492	CD4-T	mapped	tableS5_cl_exact	82715	82658	0	0.9993108867799069
+scimilarity_native	CD4-positive, CD25-positive, alpha-beta regulatory T cell	CL:0000792	Treg	mapped	tableS5_cl_exact	33	33	0	1.0
+scimilarity_native	CD4-positive, alpha-beta T cell	CL:0000624	CD4-T	mapped	tableS5_cl_exact	499239	498938	0	0.999397082359351
+scimilarity_native	CD4-positive, alpha-beta cytotoxic T cell	CL:0000934	CD4-T	mapped	tableS5_cl_exact	6541	6537	0	0.9993884727105947
+scimilarity_native	CD4-positive, alpha-beta memory T cell	CL:0000897	CD4-T	mapped	tableS5_cl_exact	4026	4024	0	0.9995032290114257
+scimilarity_native	CD8-positive, alpha-beta T cell	CL:0000625	CD8-T	mapped	tableS5_cl_exact	223737	223659	0	0.9996513763928183
+scimilarity_native	CD8-positive, alpha-beta cytotoxic T cell	CL:0000794	CD8-T	mapped	tableS5_cl_exact	42259	42065	0	0.9954092619323694
+scimilarity_native	CD8-positive, alpha-beta memory T cell	CL:0000909	CD8-T	mapped	tableS5_cl_exact	11935	11916	0	0.9984080435693339
+scimilarity_native	IgA plasma cell	CL:0000987	PB	mapped	tableS5_cl_exact	5488	5488	0	1.0
+scimilarity_native	IgG plasma cell	CL:0000985	PB	mapped	tableS5_cl_exact	3011	3011	0	1.0
+scimilarity_native	IgM plasma cell	CL:0000986	PB	mapped	tableS5_cl_exact	823	823	0	1.0
+scimilarity_native	Langerhans cell	CL:0000453	DC	mapped	curated_cl_override	33	32	0	0.9696969696969697
+scimilarity_native	T cell	CL:0000084	T	mapped	tableS5_cl_exact	39470	39383	0	0.9977957942741322
+scimilarity_native	T follicular helper cell	CL:0002038	CD4-T	mapped	tableS5_cl_exact	1742	1735	0	0.9959816303099885
+scimilarity_native	T-helper 1 cell	CL:0000545	CD4-T	mapped	tableS5_cl_exact	1	1	0	1.0
+scimilarity_native	T-helper 17 cell	CL:0000899	CD4-T	mapped	tableS5_cl_exact	13	13	0	1.0
+scimilarity_native	activated CD4-positive, alpha-beta T cell	CL:0000896	CD4-T	mapped	tableS5_cl_exact	48	48	0	1.0
+scimilarity_native	activated CD8-positive, alpha-beta T cell	CL:0000906	CD8-T	mapped	tableS5_cl_exact	771	765	0	0.9922178988326849
+scimilarity_native	alpha-beta T cell	CL:0000789	abT	mapped	tableS5_cl_exact	2591	2550	0	0.984175993824778
+scimilarity_native	alveolar macrophage	CL:0000583	M	mapped	curated_cl_override	95	39	0	0.4105263157894737
+scimilarity_native	basal cell of prostate epithelium	CL:0002341	Blood	out_of_domain	explicit_root_fallback	3	3	3	1.0
+scimilarity_native	capillary endothelial cell	CL:0002144	Blood	out_of_domain	explicit_root_fallback	4	3	3	0.75
+scimilarity_native	central memory CD4-positive, alpha-beta T cell	CL:0000904	CD4-TCM	mapped	tableS5_cl_exact	32488	32472	0	0.9995075104654026
+scimilarity_native	central memory CD8-positive, alpha-beta T cell	CL:0000907	CD8-TCM	mapped	tableS5_cl_exact	11323	11243	0	0.9929347346109688
+scimilarity_native	class switched memory B cell	CL:0000972	B-memory-switched	mapped	tableS5_cl_exact	19047	19045	0	0.9998949965873891
+scimilarity_native	classical monocyte	CL:0000860	c-mono	mapped	tableS5_cl_exact	234877	234498	0	0.9983863894719364
+scimilarity_native	common lymphoid progenitor	CL:0000051	Blood	mapped	cl_is_a_ancestor	432	431	0	0.9976851851851852
+scimilarity_native	conventional dendritic cell	CL:0000990	cDC	mapped	tableS5_cl_exact	17846	17836	0	0.9994396503418133
+scimilarity_native	dendritic cell	CL:0000451	DC	mapped	tableS5_cl_exact	1336	1336	0	1.0
+scimilarity_native	dendritic cell, human	CL:0001056	DC	mapped	tableS5_cl_exact	6392	6391	0	0.9998435544430538
+scimilarity_native	double negative thymocyte	CL:0002489	T	mapped	tableS5_cl_exact	225	225	0	1.0
+scimilarity_native	effector CD4-positive, alpha-beta T cell	CL:0001044	CD4-T	mapped	tableS5_cl_exact	1572	1567	0	0.9968193384223919
+scimilarity_native	effector CD8-positive, alpha-beta T cell	CL:0001050	CD8-T	mapped	tableS5_cl_exact	140440	140362	0	0.9994446026773
+scimilarity_native	effector memory CD4-positive, alpha-beta T cell	CL:0000905	CD4-TEM	mapped	tableS5_cl_exact	151899	151887	0	0.9999210001382498
+scimilarity_native	effector memory CD8-positive, alpha-beta T cell	CL:0000913	CD8-T	mapped	tableS5_cl_exact	63990	63953	0	0.9994217846538521
+scimilarity_native	effector memory CD8-positive, alpha-beta T cell, terminally differentiated	CL:0001062	CD8-T	mapped	tableS5_cl_exact	119490	119479	0	0.9999079420872039
+scimilarity_native	endothelial cell	CL:0000115	Blood	out_of_domain	explicit_root_fallback	10	9	9	0.9
+scimilarity_native	endothelial cell of lymphatic vessel	CL:0002138	Blood	out_of_domain	explicit_root_fallback	1	0	0	0.0
+scimilarity_native	enterocyte	CL:0019033	Blood	out_of_domain	explicit_root_fallback	5	5	5	1.0
+scimilarity_native	epithelial cell	CL:0000066	Blood	out_of_domain	explicit_root_fallback	2	2	2	1.0
+scimilarity_native	epithelial cell of proximal tubule	CL:0002306	Blood	out_of_domain	explicit_root_fallback	6	1	1	0.16666666666666666
+scimilarity_native	erythrocyte	CL:0000232	ERY	mapped	tableS5_cl_exact	6108	4577	0	0.7493451211525868
+scimilarity_native	erythroid lineage cell	CL:0000764	ERY	mapped	tableS5_cl_exact	19	17	0	0.8947368421052632
+scimilarity_native	erythroid progenitor cell	CL:0000038	ERY	mapped	curated_cl_override	1089	1019	0	0.9357208448117539
+scimilarity_native	follicular B cell	CL:0000843	B	mapped	cl_is_a_ancestor	218	217	0	0.9954128440366973
+scimilarity_native	follicular dendritic cell	CL:0000442	Blood	out_of_domain	curated_cl_override	7	7	7	1.0
+scimilarity_native	gamma-delta T cell	CL:0000798	gdT	mapped	tableS5_cl_exact	27296	27286	0	0.9996336459554513
+scimilarity_native	germinal center B cell	CL:0000844	B	mapped	cl_is_a_ancestor	3216	3216	0	1.0
+scimilarity_native	glutamatergic neuron	CL:0000679	Blood	out_of_domain	explicit_root_fallback	10	10	10	1.0
+scimilarity_native	granulocyte	CL:0000094	gran	mapped	tableS5_cl_exact	501	497	0	0.9920159680638723
+scimilarity_native	group 3 innate lymphoid cell	CL:0001071	ILC	mapped	tableS5_cl_exact	226	226	0	1.0
+scimilarity_native	hematopoietic precursor cell	CL:0008001	Blood	mapped	tableS5_cl_exact	799	798	0	0.9987484355444305
+scimilarity_native	hematopoietic stem cell	CL:0000037	Blood	mapped	tableS5_cl_exact	3589	3582	0	0.9980495959877403
+scimilarity_native	immature B cell	CL:0000816	B	mapped	tableS5_cl_exact	1388	1388	0	1.0
+scimilarity_native	inflammatory macrophage	CL:0000863	M	mapped	cl_is_a_ancestor	9	8	0	0.8888888888888888
+scimilarity_native	innate lymphoid cell	CL:0001065	ILC	mapped	tableS5_cl_exact	1779	1773	0	0.9966273187183811
+scimilarity_native	leukocyte	CL:0000738	leukocyte	mapped	curated_cl_override	2172	2149	0	0.9894106813996317
+scimilarity_native	lung macrophage	CL:1001603	M	mapped	cl_is_a_ancestor	3891	3818	0	0.9812387561038294
+scimilarity_native	lymphocyte	CL:0000542	TNK	mapped	tableS5_cl_exact	8067	8031	0	0.9955373744886575
+scimilarity_native	macrophage	CL:0000235	M	mapped	curated_cl_override	20674	17895	0	0.8655799554996614
+scimilarity_native	mast cell	CL:0000097	Blood	out_of_domain	curated_cl_override	111	54	54	0.4864864864864865
+scimilarity_native	mature NK T cell	CL:0000814	NKT	mapped	tableS5_cl_exact	50035	50007	0	0.9994403917257919
+scimilarity_native	megakaryocyte	CL:0000556	PL	mapped	tableS5_cl_exact	217	72	0	0.3317972350230415
+scimilarity_native	memory B cell	CL:0000787	B-memory	mapped	tableS5_cl_exact	50609	50585	0	0.9995257760477385
+scimilarity_native	memory T cell	CL:0000813	T	mapped	cl_is_a_ancestor	7	7	0	1.0
+scimilarity_native	monocyte	CL:0000576	mono	mapped	tableS5_cl_exact	24749	24037	0	0.9712311608549841
+scimilarity_native	mucosal invariant T cell	CL:0000940	MAIT	mapped	tableS5_cl_exact	54649	54631	0	0.9996706252630423
+scimilarity_native	myeloid cell	CL:0000763	M	mapped	curated_cl_override	470	432	0	0.9191489361702128
+scimilarity_native	myeloid dendritic cell	CL:0000782	DC	mapped	tableS5_cl_exact	9712	9709	0	0.9996911037891268
+scimilarity_native	myeloid dendritic cell, human	CL:0001057	DC	mapped	cl_is_a_ancestor	13	13	0	1.0
+scimilarity_native	myofibroblast cell	CL:0000186	Blood	out_of_domain	explicit_root_fallback	2	0	0	0.0
+scimilarity_native	naive B cell	CL:0000788	B-naive	mapped	tableS5_cl_exact	174570	174477	0	0.9994672624162227
+scimilarity_native	naive T cell	CL:0000898	T-naive	mapped	tableS5_cl_exact	225	219	0	0.9733333333333334
+scimilarity_native	naive regulatory T cell	CL:0002677	Treg	mapped	curated_cl_override	333	333	0	1.0
+scimilarity_native	naive thymus-derived CD4-positive, alpha-beta T cell	CL:0000895	CD4-T-naive	mapped	tableS5_cl_exact	746331	745775	0	0.9992550222354425
+scimilarity_native	naive thymus-derived CD8-positive, alpha-beta T cell	CL:0000900	CD8-T-naive	mapped	tableS5_cl_exact	208072	208022	0	0.9997596985658811
+scimilarity_native	native cell			unmapped	unmapped	4547	0	0	0.0
+scimilarity_native	natural killer cell	CL:0000623	NK	mapped	tableS5_cl_exact	196215	195986	0	0.9988329128761817
+scimilarity_native	neutrophil	CL:0000775	neutro	mapped	tableS5_cl_exact	570	559	0	0.980701754385965
+scimilarity_native	non-classical monocyte	CL:0000875	nc-mono	mapped	tableS5_cl_exact	55377	55303	0	0.9986637051483468
+scimilarity_native	pancreatic acinar cell	CL:0002064	Blood	out_of_domain	explicit_root_fallback	74	74	74	1.0
+scimilarity_native	plasma cell	CL:0000786	PB	mapped	tableS5_cl_exact	9274	9270	0	0.9995686866508519
+scimilarity_native	plasmablast	CL:0000980	plasma-blast	mapped	tableS5_cl_exact	10017	10017	0	1.0
+scimilarity_native	plasmacytoid dendritic cell	CL:0000784	p-DC	mapped	tableS5_cl_exact	12811	12805	0	0.9995316524861447
+scimilarity_native	plasmacytoid dendritic cell, human	CL:0001058	p-DC	mapped	curated_cl_override	21	21	0	1.0
+scimilarity_native	platelet	CL:0000233	PL	mapped	tableS5_cl_exact	23120	6084	0	0.2631487889273356
+scimilarity_native	precursor B cell	CL:0000817	B	mapped	cl_is_a_ancestor	2	1	0	0.5
+scimilarity_native	pro-B cell	CL:0000826	Blood	mapped	cl_is_a_ancestor	1	1	0	1.0
+scimilarity_native	progenitor cell	CL:0011026	Blood	mapped	tableS5_cl_exact	1449	1424	0	0.9827467218771566
+scimilarity_native	regulatory T cell	CL:0000815	Treg	mapped	tableS5_cl_exact	26314	26301	0	0.9995059664057155
+scimilarity_native	retinal rod cell	CL:0000604	Blood	out_of_domain	explicit_root_fallback	3	3	3	1.0
+scimilarity_native	secretory cell	CL:0000151	Blood	out_of_domain	explicit_root_fallback	5	5	5	1.0
+scimilarity_native	stromal cell	CL:0000499	Blood	out_of_domain	explicit_root_fallback	4	4	4	1.0
+scimilarity_native	thymocyte	CL:0000893	T	mapped	cl_is_a_ancestor	10	10	0	1.0
+scimilarity_native	tracheal goblet cell	CL:1000329	Blood	out_of_domain	explicit_root_fallback	3	3	3	1.0

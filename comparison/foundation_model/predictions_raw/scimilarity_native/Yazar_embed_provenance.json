@@ -1,0 +1,20 @@
+{
+  "dataset": "Yazar",
+  "method": "scimilarity_native",
+  "stage": "embed",
+  "model_dir": "/home/ritwik24222/Compocyte_walle_lab/comparison/foundation_model/models/scimilarity/model_v1.1",
+  "embeddings": "/home/ritwik24222/Compocyte_walle_lab/comparison/foundation_model/embeddings/scimilarity_native/Yazar.npy",
+  "n_cells": 1248980,
+  "latent_dim": 128,
+  "counts_source": "X",
+  "assay": "[\"10x 3' v2\"]",
+  "n_duplicate_symbols": 10,
+  "gene_overlap": 20476,
+  "embed_block": 10000,
+  "buffer_size_requested": 10000,
+  "use_gpu": true,
+  "gpu_name": "NVIDIA RTX A6000",
+  "peak_cuda_gib": 1.2928705215454102,
+  "runtime_s": 1382.73,
+  "protocol": "scimilarity-v1.1-tutorial-unconstrained-weighted-v2"
+}

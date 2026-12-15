@@ -1,0 +1,18 @@
+scimilarity_native_model:
+  version: v1.1
+  zenodo_record: 10685499
+  archive: model_v1.1.tar.gz
+  archive_bytes: 30310810843
+  archive_md5_official: 546251b7c435f3b1dbe38e2e420ad57f
+  archive_sha256_local: 3904fb66969bca0dd9b162955d9092f497b0769b6975caff70a17257901e68a1
+  download_url: https://zenodo.org/api/records/10685499/files/model_v1.1.tar.gz/content
+  download_date: 2026-12-04
+  api_pin: scimilarity==0.4.1
+  model_dir: model_v1.1
+  required_files:
+  - encoder.ckpt
+  - gene_order.tsv
+  - layer_sizes.json
+  - label_ints.csv
+  - annotation/labelled_kNN.bin
+  - annotation/reference_labels.tsv

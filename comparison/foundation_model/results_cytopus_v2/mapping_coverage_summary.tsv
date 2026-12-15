@@ -1,0 +1,5 @@
+method	level	n_total	n_gt_eligible	n_dropped_gt	n_model_qc_excluded	n_unmapped	n_out_of_domain_root	n_evaluated	pct_model_qc_of_gt_eligible	pct_unmapped_of_gt_eligible	pct_out_of_domain_of_gt_eligible	pct_mapped_of_gt_eligible	mapping_coverage
+azimuth_pbmcref	l2	4431117	4405287	25830	0	0	0	4405287	0.0	0.0	0.0	100.0	1.0
+celltypist_immune	low	4431117	4405287	25830	0	0	5	4405287	0.0	0.0	0.00011349998308850252	99.99988650001691	1.0
+panhuman_azimuth	fine	4431117	4405287	25830	220130	0	24	4185157	4.996950255454412	0.0	0.0005447999188248121	95.00250494462676	1.0
+scimilarity_native	native	4431117	4405287	25830	4527	0	183	4400760	0.10276288468833018	0.0	0.004154099381039192	99.89308301593063	1.0

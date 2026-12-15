@@ -1,0 +1,7 @@
+method,level,original_label,old_cl_id,new_cl_id,new_cl_label,relation,match_type,evidence,review_status,confidence,curator,date
+panhuman_azimuth,fine,CD14/CD16 monocyte,CL:0000576,CL:0002393,intermediate monocyte,exact,manual_definition,v2: intermediate monocyte definition matches CD14+CD16+,approved,high,mapping-v2-benchmark,2026-12-08
+panhuman_azimuth,fine,CXCL13 exhausted CD8 T cell,CL:0000909,CL:0020031,CD8-positive exhausted alpha-beta T cell,exact,manual_definition,v2: CD8 exhausted ab T exact term,approved,high,mapping-v2-benchmark,2026-12-08
+panhuman_azimuth,fine,CD8 T cell,CL:0000084,CL:0000625,"CD8-positive, alpha-beta T cell",exact,manual_definition,v2: CD8 ab T; prior generic T-cell mapping under-specific,approved,high,mapping-v2-benchmark,2026-12-08
+panhuman_azimuth,fine,GZMB CD8 T cell,CL:0000909,CL:0000794,"CD8-positive, alpha-beta cytotoxic T cell",broad,manual_definition,v2: cytotoxic CD8; memory-effector GZMB state generalized,approved,high,mapping-v2-benchmark,2026-12-08
+panhuman_azimuth,fine,KLRB1 CD8 T cell,CL:0000909,CL:0000625,"CD8-positive, alpha-beta T cell",broad,manual_definition,v2: KLRB1 CD8 generalized to CD8 ab T parent,approved,high,mapping-v2-benchmark,2026-12-08
+panhuman_azimuth,fine,Treg cell,CL:0000792,CL:0000815,regulatory T cell,exact,manual_definition,v2: generic regulatory T; prior CD4/CD25-specific target over-specified,approved,high,mapping-v2-benchmark,2026-12-08

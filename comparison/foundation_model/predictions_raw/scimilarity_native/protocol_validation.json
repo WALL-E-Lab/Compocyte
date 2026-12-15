@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "dataset": "Lee",
+  "n_cells": 1024,
+  "chunk_size": 256,
+  "max_chunk_embedding_abs_error": 0.0,
+  "max_cpu_gpu_embedding_abs_error": 7.748603820800781e-07,
+  "n_reference_cells": 7913892,
+  "n_classes": 203,
+  "reference_study_metadata_available": false,
+  "protocol": "scimilarity-v1.1-tutorial-unconstrained-weighted-v2"
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "Rodriguez_Ubreva",
+  "method": "scimilarity_native",
+  "level": "native",
+  "mode": "unconstrained",
+  "protocol": "scimilarity-v1.1-tutorial-unconstrained-weighted-v2",
+  "model_dir": "/home/ritwik24222/Compocyte_walle_lab/comparison/foundation_model/models/scimilarity/model_v1.1",
+  "embeddings": "/home/ritwik24222/Compocyte_walle_lab/comparison/foundation_model/embeddings/scimilarity_native/Rodriguez_Ubreva.npy",
+  "annotation_reference": "training_index_not_23.4M_cellsearch",
+  "n_reference_cells": 7913892,
+  "n_classes": 203,
+  "k": 50,
+  "ef": 100,
+  "weighting": true,
+  "knn_batch": 50000,
+  "n_cells": 95064,
+  "n_unmapped": 235,
+  "n_lowconf": 331,
+  "n_outlier_score_lt_33": 5755,
+  "frac_nn1_zero": 0.0,
+  "reference_study_metadata_available": false,
+  "runtime_s": 31.35
+}

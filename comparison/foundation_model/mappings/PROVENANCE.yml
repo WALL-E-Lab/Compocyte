@@ -1,0 +1,68 @@
+# Mapping provenance — comparison/foundation_model/mappings
+cl_ontology:
+  release: 2026-11-13
+  ols_updated: 2026-11-17
+  source: https://www.ebi.ac.uk/ols4/api/ontologies/cl
+  resolution_date: 2026-11-18
+models:
+  scsimilarity: {model: v1.1, zenodo: 10685499, api: scimilarity-0.4.1, checkpoint_intended_api: 0.2.0, annotation_reference: '~7.9M training cells (not the 23.4M cellsearch atlas)', classes_resolved: 203, unmapped: 2, primary_protocol: 'official tutorial unconstrained weighted k=50 ef=100 buffer_size=10000', primary_datasets: 'fair11 unseen 10x; Stephenson/Perez train excluded; Wilk Seq-Well sensitivity'}
+  panhuman_azimuth: {package: panhumanpy-1.0.0, model_version: v1, weights_zenodo: 10.5281/zenodo.20401417, crosswalk_doi: 10.48539/HBM727.TLKL.237, crosswalk_rows_frozen: 446}
+  celltypist_immune:
+    package: celltypist-1.7.1
+    models_pinned_dir: models/celltypist
+    source: https://doi.org/10.1126/science.abl5197 (Domínguez-Conde et al. 2022; 20 tissues / 18 studies)
+    Immune_All_Low.pkl:
+      url: https://celltypist.cog.sanger.ac.uk/models/Pan_Immune_CellTypist/v2/Immune_All_Low.pkl
+      version: v2
+      date: '2022-07-16'
+      cell_types: 98
+      features: 6639
+      role: primary (low-hierarchy = high-resolution)
+      sha256: 290874d35dac039d4c9218c343fde4aac1077709b72a331ce7266f6828c36502
+    Immune_All_High.pkl:
+      url: https://celltypist.cog.sanger.ac.uk/models/Pan_Immune_CellTypist/v2/Immune_All_High.pkl
+      version: v2
+      date: '2022-07-16'
+      cell_types: 32
+      features: 6639
+      role: sensitivity (high-hierarchy = low-resolution)
+      sha256: a715fec36c2c421f7c4e31cf4cb4bea883eedab7fd7b20a4b76f091c22660448
+    crosswalk: mappings/celltypist_to_cl.csv (132 rows; built 2026-12-01 from the pinned pkls,
+      Table S5 Celltypist_to_Cytopus curation aid, resolved against pinned CL 2026-11-13;
+      100%-coverage gate vs live pkl vocabulary)
+    inference: majority_voting=True, min_prop=0, over_clustering shared between the two models;
+      sklearn LR scoring on CPU (shipped model, out-of-box); GPU (rapids-singlecell 0.10.10,
+      RAPIDS 24.08, ct-gpu env) accelerates the over-clustering only
+    runtime_patches: >-
+      cupy filter_genes/HVG pre-GPU-transfer; scipy>=1.13 COO clip guard;
+      2026-12-02 OOM fix for >1M-cell datasets (Kock/Yazar): subset to <=2500 HVGs on CPU
+      BEFORE GPU transfer (upstream transferred the full 1M x 35k matrix first) +
+      transparent full-CPU retry of the over-clustering on residual GPU OOM
+      (Yazar used it; recorded in metrics device column) (probe-gated)
+  scgpt: {checkpoint: whole-human Drive-1oWh_-ZRdhtoGQ2Fw24HP41FgLoomVo-y, mode: kNN-from-CL-reference, crosswalk_needed: false}
+  uce: {checkpoint: 33-layer figshare-24320806, mode: kNN-from-CL-reference, crosswalk_needed: false}
+  scvi_hub: {s3: cellxgene-contrib-public/models/scvi/2024-02-12/homo_sapiens, census: 2023-12-15, mode: kNN-from-CL-reference, crosswalk_needed: false}
+ground_truth:
+  table_s5_source: bioRxiv-10.64898-2026.05.30.728980v2-supplementary media-7.csv (263 rows)
+  gt_terms: '105 author CL names, resolved_exact_or_synonym: 104, unmapped: 1 (unknown)'
+  hierarchy_metrics_root: CL DAG (is_a), hematopoietic subtree for reporting
+cytopus_v2:
+  status: executed 2026-12-10
+  mapping_version: cytopus-v2-cl-v2-qc-fix
+  documentation: docs/cytopus_mapping_v2.md
+  scientific_sources:
+    compocyte: Paperclip bio_42381a727236; DOI 10.64898/2026.05.30.728980
+    cytopus: Paperclip PMC10958532; DOI 10.1038/s41587-023-01940-3
+    scimilarity: Paperclip PMC11864978; DOI 10.1038/s41586-024-08411-y
+  table_s5: cl_cytopus_bridge.csv verified verbatim against sources/compocyte_biorxiv_v2_suppl_media-7.csv
+  bridge_policy: three mapping directions kept separate; 17 CL conflicts frozen in cl_cytopus_bridge_conflicts_v2.tsv
+  hierarchy: comparison/data/suco_pbmc/hierarchy.pkl; rooted Blood tree (86 nodes, 85 edges)
+  cl_routed_methods: [scimilarity_native, panhuman_azimuth]
+  native_tableS5_methods: [azimuth_pbmcref, celltypist_immune]
+  ground_truth_route: PBMC_extended_to_Cytopus only; Remove and ERY/PL excluded; MAIT CL-v2 alias rescued
+  prediction_policy: no prediction-side Remove filtering; out-of-domain CL predictions retained at Blood and audited
+  qc_fix: CellTypist Rabadam and Binvignat use predictions_qc_fix unfiltered parquets
+  no_model_inference: true
+  detailed_provenance: cytopus_mapping_provenance_v2.json
+  results: results_cytopus_v2 (44 fair-11 method-dataset rows, metrics, audits, confusion, per-class, 3 figures)
+  pipeline: scripts/run_cytopus_v2_benchmark.sh

@@ -1,0 +1,107 @@
+method,original_label,cl_id,cl_label,cytopus,gt_status,mapping_source,note,mapping_version
+ground_truth,B cell,CL:0000236,B cell,B,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD14-low, CD16-positive monocyte",CL:0002396,"CD14-low, CD16-positive monocyte",nc-mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,CD14-positive monocyte,CL:0001054,CD14-positive monocyte,c-mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD14-positive, CD16-negative classical monocyte",CL:0002057,"CD14-positive, CD16-negative classical monocyte",c-mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,CD141-positive myeloid dendritic cell,CL:0002394,CD141-positive myeloid dendritic cell,cDC1,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD16-negative, CD56-bright natural killer cell, human",CL:0000938,"CD16-negative, CD56-bright natural killer cell, human",CD56bright-NK,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD16-positive, CD56-dim natural killer cell, human",CL:0000939,"CD16-positive, CD56-dim natural killer cell, human",CD56dim-NK,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,CD1c-positive myeloid dendritic cell,CL:0002399,CD1c-positive myeloid dendritic cell,cDC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD34-positive, CD38-negative hematopoietic stem cell",CL:0001024,"CD34-positive, CD38-negative hematopoietic stem cell",Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,CD4-positive helper T cell,CL:0000492,CD4-positive helper T cell,CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CL:0000792,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",Treg,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD4-positive, alpha-beta T cell",CL:0000624,"CD4-positive, alpha-beta T cell",CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD4-positive, alpha-beta cytotoxic T cell",CL:0000934,"CD4-positive, alpha-beta cytotoxic T cell",CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD4-positive, alpha-beta memory T cell",CL:0000897,"CD4-positive, alpha-beta memory T cell",CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD8-positive, alpha-beta T cell",CL:0000625,"CD8-positive, alpha-beta T cell",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD8-positive, alpha-beta cytokine secreting effector T cell",CL:0000908,"CD8-positive, alpha-beta cytokine secreting effector T cell",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD8-positive, alpha-beta cytotoxic T cell",CL:0000794,"CD8-positive, alpha-beta cytotoxic T cell",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD8-positive, alpha-beta memory T cell",CL:0000909,"CD8-positive, alpha-beta memory T cell",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"CD8-positive, alpha-beta memory T cell, CD45RO-positive",CL:0001203,"CD8-positive, alpha-beta memory T cell, CD45RO-positive",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"ILC1, human",CL:0001077,"ILC1, human",ILC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,IgA plasma cell,CL:0000987,IgA plasma cell,PB,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,IgA plasmablast,CL:0000984,IgA plasmablast,plasma-blast_IgA,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,IgG memory B cell,CL:0000979,IgG memory B cell,B-memory-switched,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,IgG plasma cell,CL:0000985,IgG plasma cell,PB,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,IgG plasmablast,CL:0000982,IgG plasmablast,plasma-blast_IgG,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,IgG-negative class switched memory B cell,CL:0002117,IgG-negative class switched memory B cell,B-memory-switched,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,IgM plasma cell,CL:0000986,IgM plasma cell,PB,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,MHC-II-positive classical monocyte,CL:0002470,MHC-II-positive classical monocyte,c-mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,T cell,CL:0000084,T cell,T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,T follicular helper cell,CL:0002038,T follicular helper cell,CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,T-helper 1 cell,CL:0000545,T-helper 1 cell,CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,T-helper 17 cell,CL:0000899,T-helper 17 cell,CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,T-helper 2 cell,CL:0000546,T-helper 2 cell,CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,T-helper 22 cell,CL:0001042,T-helper 22 cell,CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"activated CD4-positive, alpha-beta T cell",CL:0000896,"activated CD4-positive, alpha-beta T cell",CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"activated CD8-positive, alpha-beta T cell",CL:0000906,"activated CD8-positive, alpha-beta T cell",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,activated type II NK T cell,CL:0000931,activated type II NK T cell,NKT,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,alpha-beta T cell,CL:0000789,alpha-beta T cell,abT,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,alveolar macrophage,CL:0000583,alveolar macrophage,Remove,drop,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,basophil,CL:0000767,basophil,baso,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,blood cell,CL:0000081,blood cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"central memory CD4-positive, alpha-beta T cell",CL:0000904,"central memory CD4-positive, alpha-beta T cell",CD4-TCM,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"central memory CD8-positive, alpha-beta T cell",CL:0000907,"central memory CD8-positive, alpha-beta T cell",CD8-TCM,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,class switched memory B cell,CL:0000972,class switched memory B cell,B-memory-switched,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,classical monocyte,CL:0000860,classical monocyte,c-mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,common myeloid progenitor,CL:0000049,common myeloid progenitor,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,conventional dendritic cell,CL:0000990,conventional dendritic cell,cDC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,dendritic cell,CL:0000451,dendritic cell,DC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"dendritic cell, human",CL:0001056,"dendritic cell, human",DC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,double negative T regulatory cell,CL:0011024,double negative T regulatory cell,Treg,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,double negative thymocyte,CL:0002489,double negative thymocyte,T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"double-positive, alpha-beta thymocyte",CL:0000809,"double-positive, alpha-beta thymocyte",T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"effector CD4-positive, alpha-beta T cell",CL:0001044,"effector CD4-positive, alpha-beta T cell",CD4-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"effector CD8-positive, alpha-beta T cell",CL:0001050,"effector CD8-positive, alpha-beta T cell",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"effector memory CD4-positive, alpha-beta T cell",CL:0000905,"effector memory CD4-positive, alpha-beta T cell",CD4-TEM,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"effector memory CD8-positive, alpha-beta T cell",CL:0000913,"effector memory CD8-positive, alpha-beta T cell",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"effector memory CD8-positive, alpha-beta T cell, terminally differentiated",CL:0001062,"effector memory CD8-positive, alpha-beta T cell, terminally differentiated",CD8-T,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,endothelial cell,CL:0000115,endothelial cell,Remove,drop,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,enucleated reticulocyte,CL:0002422,enucleated reticulocyte,ERY,ery_pl,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,epithelial cell of proximal tubule segment 1,CL:4030009,epithelial cell of proximal tubule segment 1,Remove,drop,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,erythrocyte,CL:0000232,erythrocyte,ERY,ery_pl,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,erythroid lineage cell,CL:0000764,erythroid lineage cell,ERY,ery_pl,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"erythroid progenitor cell, mammalian",CL:0001066,"erythroid progenitor cell, mammalian",ERY,ery_pl,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,fibroblast,CL:0000057,fibroblast,Remove,drop,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,gamma-delta T cell,CL:0000798,gamma-delta T cell,gdT,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,granulocyte,CL:0000094,granulocyte,gran,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"group 2 innate lymphoid cell, human",CL:0001081,"group 2 innate lymphoid cell, human",ILC2,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,group 3 innate lymphoid cell,CL:0001071,group 3 innate lymphoid cell,ILC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,hematopoietic precursor cell,CL:0008001,hematopoietic precursor cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,hematopoietic stem cell,CL:0000037,hematopoietic stem cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,immature B cell,CL:0000816,immature B cell,B,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,innate lymphoid cell,CL:0001065,innate lymphoid cell,ILC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,intermediate monocyte,CL:0002393,intermediate monocyte,i-mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,lymphocyte,CL:0000542,lymphocyte,TNK,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,macrophage,CL:0000235,macrophage,Remove,drop,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,malignant cell,CL:0001064,malignant cell,Remove,drop,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,mast cell,CL:0000097,mast cell,Remove,drop,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,mature B cell,CL:0000785,mature B cell,B,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,mature NK T cell,CL:0000814,mature NK T cell,NKT,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,megakaryocyte,CL:0000556,megakaryocyte,PL,ery_pl,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,megakaryocyte-erythroid progenitor cell,CL:0000050,megakaryocyte-erythroid progenitor cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,memory B cell,CL:0000787,memory B cell,B-memory,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,monocyte,CL:0000576,monocyte,mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,mucosal invariant T cell,CL:0000940,mucosal-associated invariant T cell,MAIT,keep,PBMC_extended_to_Cytopus,CL synonyms include 'mucosal invariant T cell'/MAIT (verified via OLS term API),cytopus-v2-cl-v2-qc-fix
+ground_truth,myeloid dendritic cell,CL:0000782,myeloid dendritic cell,DC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,myeloid lineage restricted progenitor cell,CL:0000839,myeloid lineage restricted progenitor cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,naive B cell,CL:0000788,naive B cell,B-naive,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,naive T cell,CL:0000898,naive T cell,T-naive,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"naive thymus-derived CD4-positive, alpha-beta T cell",CL:0000895,"naive thymus-derived CD4-positive, alpha-beta T cell",CD4-T-naive,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,"naive thymus-derived CD8-positive, alpha-beta T cell",CL:0000900,"naive thymus-derived CD8-positive, alpha-beta T cell",CD8-T-naive,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,natural killer cell,CL:0000623,natural killer cell,NK,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,neutrophil,CL:0000775,neutrophil,neutro,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,non-classical monocyte,CL:0000875,non-classical monocyte,nc-mono,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,peripheral blood mononuclear cell,CL:2000001,peripheral blood mononuclear cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,plasma cell,CL:0000786,plasma cell,PB,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,plasmablast,CL:0000980,plasmablast,plasma-blast,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,plasmacytoid dendritic cell,CL:0000784,plasmacytoid dendritic cell,p-DC,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,platelet,CL:0000233,platelet,PL,ery_pl,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,progenitor cell,CL:0011026,progenitor cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,regulatory T cell,CL:0000815,regulatory T cell,Treg,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,stem cell,CL:0000034,stem cell,Blood,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,transitional stage B cell,CL:0000818,transitional stage B cell,B,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,type I NK T cell,CL:0000921,type I NK T cell,NKT,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,unknown,,,Remove,drop,PBMC_extended_to_Cytopus,GT placeholder label; drop per Table S5 Remove policy,cytopus-v2-cl-v2-qc-fix
+ground_truth,unswitched memory B cell,CL:0000970,unswitched memory B cell,B-memory-non-switched,keep,PBMC_extended_to_Cytopus,,cytopus-v2-cl-v2-qc-fix
+ground_truth,mucosal-associated invariant T cell,CL:0000940,mucosal-associated invariant T cell,MAIT,keep,PBMC_extended_to_Cytopus,v2: alias of mucosal invariant T cell; rescues valid MAIT GT cells,cytopus-v2-cl-v2-qc-fix

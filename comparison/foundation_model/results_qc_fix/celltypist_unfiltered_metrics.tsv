@@ -1,0 +1,3 @@
+method	dataset	level	subset	n_total	n_evaluated	n_unassigned	n_unmapped	n_alias_remaps	device	flat_accuracy	hF1	hP	hR	cl_root	runtime_s
+celltypist_immune	Rabadam	low_qcfix_unfiltered	primary	105827	105827	0	0	146	qc-fix-unfiltered	0.19703856293762462	0.7169638169068081	0.7209377575790664	0.7130334462431582	CL:0000988	107.12
+celltypist_immune	Binvignat	low_qcfix_unfiltered	primary	108717	108717	0	0	127	qc-fix-unfiltered	0.21223911623757094	0.6496542358412006	0.6672364099907754	0.6329748784521086	CL:0000988	82.82

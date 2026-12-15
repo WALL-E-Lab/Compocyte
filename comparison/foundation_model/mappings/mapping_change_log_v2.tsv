@@ -1,0 +1,49 @@
+method	level	label	old_cl	new_cl	relation_change	note
+azimuth_pbmcref	l2	CD4 TCM	CL:0000897	CL:0000904	broad->exact	v2: central-memory CD4 exact term exists in pinned CL; replaces generic memory parent
+azimuth_pbmcref	l2	CD8 TCM	CL:0000909	CL:0000907	broad->exact	v2: central-memory CD8 exact term exists; replaces generic memory parent
+azimuth_pbmcref	l2	CD4 TEM	CL:0001044	CL:0000905	broad->exact	v2: effector-memory CD4 exact term exists; replaces effector parent
+azimuth_pbmcref	l2	CD8 TEM	CL:0001050	CL:0000913	broad->exact	v2: effector-memory CD8 exact term exists; replaces effector parent
+azimuth_pbmcref	l2	CD8 TEM_4	CL:0001050	CL:0000913	broad->broad	v2: numbered subcluster to effector-memory CD8 parent
+azimuth_pbmcref	l2	CD8 TEM_5	CL:0001050	CL:0000913	broad->broad	v2: numbered subcluster to effector-memory CD8 parent
+azimuth_pbmcref	l2	CD8 TEM_6	CL:0001050	CL:0000913	broad->broad	v2: numbered subcluster to effector-memory CD8 parent
+azimuth_pbmcref	l2	NK	CL:0000939	CL:0000623	narrow->exact	v2: bulk NK to generic NK; prior CD16-dim narrow target over-specified
+azimuth_pbmcref	l2	NK_1	CL:0000939	CL:0000623	narrow->broad	v2: NK subcluster to generic NK parent
+azimuth_pbmcref	l2	NK_2	CL:0000939	CL:0000623	narrow->broad	v2: NK subcluster to generic NK parent
+azimuth_pbmcref	l2	NK_3	CL:0000939	CL:0000623	narrow->broad	v2: NK subcluster to generic NK parent
+azimuth_pbmcref	l2	NK_4	CL:0000939	CL:0000623	narrow->broad	v2: NK subcluster to generic NK parent
+azimuth_pbmcref	l2	NK Proliferating	CL:0000623	CL:4033071	broad->exact	v2: cycling NK exact term
+azimuth_pbmcref	l2	CD4 Proliferating	CL:0000896	CL:4033075	broad->exact	v2: cycling CD4 ab T exact term
+azimuth_pbmcref	l2	CD8 Proliferating	CL:0000906	CL:4033074	broad->exact	v2: cycling CD8 ab T exact term
+azimuth_pbmcref	l2	Treg Memory	CL:0000815	CL:0002678	broad->exact	v2: memory regulatory T exact term
+azimuth_pbmcref	l2	Treg Naive	CL:0000815	CL:0002677	broad->exact	v2: naive regulatory T exact term
+azimuth_pbmcref	l2	ASDC	CL:0000451	CL:0017009	broad->exact	v2: Axl+ dendritic cell human exact term
+azimuth_pbmcref	l2	cDC2_1	CL:0002399	CL:0002399	exact->broad	v2: numbered subcluster; relation exact->broad
+azimuth_pbmcref	l2	cDC2_2	CL:0002399	CL:0002399	exact->broad	v2: numbered subcluster; relation exact->broad
+azimuth_pbmcref	l2	gdT_1	CL:0000798	CL:0000798	exact->broad	v2: numbered subcluster; relation exact->broad
+azimuth_pbmcref	l2	gdT_2	CL:0000798	CL:0000798	exact->broad	v2: numbered subcluster; relation exact->broad
+azimuth_pbmcref	l2	gdT_3	CL:0000798	CL:0000798	exact->broad	v2: numbered subcluster; relation exact->broad
+azimuth_pbmcref	l2	gdT_4	CL:0000798	CL:0000798	exact->broad	v2: numbered subcluster; relation exact->broad
+celltypist_immune	low	Follicular B cells	CL:0000236	CL:0000843	broad->exact	v2: follicular B cell term exists; prior generic-B claim incorrect
+celltypist_immune	low	Tcm/Naive helper T cells	CL:0000897	CL:0000624	broad->union	v2: union of naive CD4 CL:0000895 + central-memory CD4 CL:0000904; scored at common CD4 ab T parent
+celltypist_immune	low	Tcm/Naive cytotoxic T cells	CL:0000909	CL:0000625	broad->union	v2: union of naive CD8 CL:0000900 + central-memory CD8 CL:0000907; scored at common CD8 ab T parent
+celltypist_immune	low	Tem/Temra cytotoxic T cells	CL:0000909	CL:0000909	broad->union	v2: memory-family CD8 union; generic memory kept as scoring parent, not exact
+celltypist_immune	low	Tem/Trm cytotoxic T cells	CL:0000909	CL:0000909	broad->union	v2: memory-family CD8 union; generic memory kept as scoring parent, not exact
+celltypist_immune	low	Trm cytotoxic T cells	CL:0000909	CL:0000909	broad->union	v2: tissue-resident biology not in pinned CL for blood; union, scoring parent generic CD8 memory
+celltypist_immune	high	HSC/MPP	CL:0000037	CL:0008001	broad->union	v2: HSC+MPP union; scored at hematopoietic precursor parent
+celltypist_immune	low	HSC/MPP	CL:0000037	CL:0008001	broad->union	v2: HSC+MPP union; scored at hematopoietic precursor parent
+celltypist_immune	low	Early lymphoid/T lymphoid	CL:0000936	CL:0000936	exact->union	v2: early-lymphoid/T union; nearest term kept as parent, not exact
+celltypist_immune	low	MEMP	CL:0000050	CL:0000050	narrow->union	v2: MK+erythroid+mast union; MEP kept as scoring parent
+celltypist_immune	low	Megakaryocyte-erythroid-mast cell progenitor	CL:0000050	CL:0000050	narrow->union	v2: spelling variant of MEMP; same union handling
+celltypist_immune	high	Megakaryocytes/platelets	CL:0000556	CL:0000556	narrow->union	v2: MK/platelet union; MK kept as scoring parent, platelet CL:0000233 alternate
+celltypist_immune	low	Megakaryocytes/platelets	CL:0000556	CL:0000556	narrow->union	v2: MK/platelet union; MK kept as scoring parent, platelet CL:0000233 alternate
+celltypist_immune	low	Memory CD4+ cytotoxic T cells	CL:0000934	CL:0000934	exact->broad	v2: target drops memory qualifier; exact->broad
+celltypist_immune	low	Pre-pro-B cells	CL:0008001	CL:0002045	broad->exact	v2: fraction A pre-pro B exact term
+celltypist_immune	high	Mono-mac	CL:0000235	CL:0000113	broad->broad	v2: mononuclear phagocyte common parent instead of macrophage-only
+celltypist_immune	low	Mono-mac	CL:0000235	CL:0000113	broad->broad	v2: mononuclear phagocyte common parent instead of macrophage-only
+panhuman_azimuth	fine	CD14/CD16 monocyte	CL:0000576	CL:0002393	exact	v2: intermediate monocyte definition matches CD14+CD16+
+panhuman_azimuth	fine	CXCL13 exhausted CD8 T cell	CL:0000909	CL:0020031	exact	v2: CD8 exhausted ab T exact term
+panhuman_azimuth	fine	CD8 T cell	CL:0000084	CL:0000625	exact	v2: CD8 ab T; prior generic T-cell mapping under-specific
+panhuman_azimuth	fine	GZMB CD8 T cell	CL:0000909	CL:0000794	broad	v2: cytotoxic CD8; memory-effector GZMB state generalized
+panhuman_azimuth	fine	KLRB1 CD8 T cell	CL:0000909	CL:0000625	broad	v2: KLRB1 CD8 generalized to CD8 ab T parent
+panhuman_azimuth	fine	Treg cell	CL:0000792	CL:0000815	exact	v2: generic regulatory T; prior CD4/CD25-specific target over-specified
+ground_truth	-	mucosal-associated invariant T cell		CL:0000940	new-row	MAIT alias rescue
